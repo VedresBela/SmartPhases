@@ -1,0 +1,190 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // 0. Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ===============================================================
+    // 3. Primitive Definitions
+    // ===============================================================
+    
+    function isValidId(id) { 
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); 
+    }
+    
+    function incoming() { 
+      return request.resource.data; 
+    }
+    
+    function existing() { 
+      return resource.data; 
+    }
+    
+    function isSignedIn() { 
+      return request.auth != null; 
+    }
+    
+    // In this app, admins are identified by email + verification
+    // Since we don't have an 'admins' collection explicitly in blueprint, 
+    // we use the trusted emails from the environment.
+    function isAdmin() { 
+      return isSignedIn() && 
+             request.auth.token.email_verified == true &&
+             (request.auth.token.email == "hello@smartphases.hu" || 
+              request.auth.token.email == "hello@archphases.hu"); 
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // ===============================================================
+    // 2. Validation Blueprints
+    // ===============================================================
+
+    function isValidUser(data) {
+      let requiredFields = ['uid', 'name', 'email', 'credits', 'role'];
+      return data.keys().hasAll(requiredFields) &&
+             data.uid == request.auth.uid &&
+             data.email == request.auth.token.email &&
+             data.credits is number &&
+             data.role in ['user', 'admin'] &&
+             data.name is string && data.name.size() >= 2 && data.name.size() <= 100 &&
+             (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 500)) &&
+             (!('company' in data) || (data.company is string && data.company.size() <= 100)) &&
+             (!('totalCredits' in data) || data.totalCredits is number) &&
+             (!('reservedCredits' in data) || data.reservedCredits is number);
+    }
+
+    function isValidBrandKit(data) {
+      let requiredFields = ['id', 'name', 'tone', 'address'];
+      return data.keys().hasAll(requiredFields) &&
+             data.id is string && data.id.size() <= 128 &&
+             data.name is string && data.name.size() > 0 && data.name.size() <= 100 &&
+             data.tone is string && data.tone.size() <= 2000 &&
+             data.address is string && data.address.size() <= 500;
+    }
+
+    // ===============================================================
+    // 4. Match Blocks
+    // ===============================================================
+
+    // Settings
+    match /settings/{docId} {
+      allow read: if isSignedIn() && isValidId(docId);
+      allow write: if isAdmin();
+    }
+
+    // User profiles
+    match /users/{userId} {
+      allow get: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      allow list: if isAdmin();
+      
+      allow create: if isOwner(userId) && isValidId(userId) && isValidUser(incoming()) && (
+        incoming().role == 'user' || isAdmin()
+      );
+      
+      allow update: if (isOwner(userId) || isAdmin()) && isValidId(userId) && (
+        isAdmin() || (
+          isValidUser(incoming()) && (
+            // Action: Update basic profile info
+            (incoming().diff(existing()).affectedKeys().hasOnly(['name', 'photoURL', 'company', 'displayName', 'companyName', 'lastLogin', 'settings', 'postStats', 'activeBrandKitId'])) &&
+            // Integrity checks
+            incoming().uid == existing().uid &&
+            incoming().email == existing().email &&
+            incoming().credits == existing().credits &&
+            incoming().role == existing().role &&
+            (!('totalCredits' in existing()) || incoming().totalCredits == existing().totalCredits) &&
+            (!('reservedCredits' in existing()) || incoming().reservedCredits == existing().reservedCredits)
+          )
+        )
+      );
+      
+      allow delete: if isAdmin();
+
+      // Subcollections
+      
+      match /creditHistory/{historyId} {
+        allow read: if (isOwner(userId) || isAdmin()) && isValidId(historyId);
+        allow write: if isAdmin(); // Users CANNOT write to history directly
+      }
+
+      match /creditReservations/{resId} {
+        allow read: if (isOwner(userId) || isAdmin()) && isValidId(resId);
+        allow write: if isAdmin(); // Users CANNOT write to reservations directly
+      }
+
+      match /brandKits/{kitId} {
+        allow read: if (isOwner(userId) || isAdmin()) && isValidId(kitId);
+        allow create: if isOwner(userId) && isValidId(kitId) && isValidBrandKit(incoming());
+        allow update: if (isOwner(userId) || isAdmin()) && isValidId(kitId) && (
+          isAdmin() || (
+            isValidBrandKit(incoming()) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['name', 'tone', 'address', 'executiveSummary', 'linguisticGuidelines', 'brandGuidelines', 'customInstructions', 'updatedAt'])
+          )
+        );
+        allow delete: if isOwner(userId) || isAdmin();
+
+        match /media/{mediaId} {
+          allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(mediaId);
+        }
+      }
+
+      match /calendar_summaries/{yearMonth} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(yearMonth);
+      }
+
+      match /campaignTemplates/{templateId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(templateId);
+      }
+
+      match /style_profiles/{profileId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(profileId);
+        
+        match /{allPaths=**} {
+          allow read, write: if (isOwner(userId) || isAdmin());
+        }
+      }
+    }
+
+    // Bug Reports
+    match /bugReports/{reportId} {
+      allow read: if isSignedIn() && isValidId(reportId) && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isSignedIn() && isValidId(reportId) && incoming().userId == request.auth.uid && 
+                     incoming().keys().hasAll(['userId', 'title', 'description', 'status']) &&
+                     incoming().description.size() <= 2000;
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Tickets
+    match /tickets/{ticketId} {
+      allow read: if isSignedIn() && isValidId(ticketId) && (resource.data.userId == request.auth.uid || isAdmin());
+      allow create: if isSignedIn() && isValidId(ticketId) && incoming().userId == request.auth.uid;
+      allow update, delete: if isAdmin();
+    }
+
+    // Assets
+    match /assets/{assetId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // System Intelligence
+    match /system_intelligence/{intelligenceId} {
+      allow read: if isSignedIn() && isValidId(intelligenceId);
+      allow write: if isAdmin();
+    }
+
+    // Audit Logs
+    match /auditLogs/{logId} {
+      allow read: if isAdmin();
+      allow create: if isSignedIn() && isValidId(logId);
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --color-primary: #D98B2B;
+  --color-primary-hover: #C37D27;
+  --color-bg-light: #F0EFED;
+  --color-input-bg: #FDFDFD;
+  --color-navy: #123859;
+  --color-muted-green: #668E6B;
+
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 120ms;
+  --duration-normal: 180ms;
+  --duration-slow: 260ms;
+  --duration-panel: 300ms;
+}
+
+@theme inline {
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-slider-track: var(--slider-track);
+  --color-slider-fill: var(--slider-fill);
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #0F2E48;
+  --card: #F8FAFC;
+  --card-foreground: #0F2E48;
+  --popover: #F8FAFC;
+  --popover-foreground: #0F2E48;
+  --primary: #D98B2B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F1F5F9;
+  --secondary-foreground: #0F2E48;
+  --muted: #F1F5F9;
+  --muted-foreground: #6B7280;
+  --accent: #F1F5F9;
+  --accent-foreground: #0F2E48;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --success: #F0FDF4;
+  --success-foreground: #166534;
+  --warning: #FFFBEB;
+  --warning-foreground: #92400E;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #D98B2B;
+  --radius: 0.5rem; /* 8px */
+  --chart-1: #D98B2B;
+  --chart-2: #123859;
+  --chart-3: #0E2D40;
+  --chart-4: #D1D5DB;
+  --chart-5: #E5E7EB;
+  --sidebar: #F8FAFC;
+  --sidebar-foreground: #0F2E48;
+  --sidebar-primary: #D98B2B;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F1F5F9;
+  --sidebar-accent-foreground: #0F2E48;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #D98B2B;
+  --slider-track: #E2E8F0;
+  --slider-fill: #D98B2B;
+}
+
+.dark {
+  --background: #0F2E48;
+  --foreground: #F9FAFB;
+  --card: #153A5A;
+  --card-foreground: #F9FAFB;
+  --popover: #153A5A;
+  --popover-foreground: #F9FAFB;
+  --primary: #D98B2B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1E4E76;
+  --secondary-foreground: #F9FAFB;
+  --muted: #1E4E76;
+  --muted-foreground: #A1A1AA;
+  --accent: #1E4E76;
+  --accent-foreground: #F9FAFB;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --success: #14532D;
+  --success-foreground: #BBF7D0;
+  --warning: #78350F;
+  --warning-foreground: #FDE68A;
+  --border: #1E4E76;
+  --input: #1E4E76;
+  --ring: #D98B2B;
+  --sidebar: #0F2E48;
+  --sidebar-foreground: #F9FAFB;
+  --sidebar-primary: #D98B2B;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #1E4E76;
+  --sidebar-accent-foreground: #F9FAFB;
+  --sidebar-border: #1E4E76;
+  --sidebar-ring: #D98B2B;
+  --slider-track: #1E4E76;
+  --slider-fill: #D98B2B;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body::before {
+    content: "";
+    @apply fixed inset-0 pointer-events-none;
+    z-index: -2;
+    /* Balanced density tileable topography */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%230F2E48' stroke-width='0.4' opacity='0.2'%3E%3Cpath d='M-100 0Q50-20 200 0T500 0M-100 24 Q50 0 200 24 T500 24 M-100 48 Q50 24 200 48 T500 48 M-100 72 Q50 48 200 72 T500 72 M-100 96 Q50 72 200 96 T500 96 M-100 120 Q50 96 200 120 T500 120 M-100 144 Q50 120 200 144 T500 144 M-100 168 Q50 144 200 168 T500 168 M-100 192 Q50 168 200 192 T500 192 M-100 216 Q50 192 200 216 T500 216 M-100 240 Q50 216 200 240 T500 240 M-100 264 Q50 240 200 264 T500 264 M-100 288 Q50 264 200 288 T500 288 M-100 312 Q50 288 200 312 T500 312 M-100 336 Q50 312 200 336 T500 336 M-100 360 Q50 336 200 360 T500 360 M-100 384 Q50 360 200 384 T500 384 M-100 408 Q50 384 200 408 T500 408 M-100 432 Q50 408 200 432 T500 432 M-100 456 Q50 432 200 456 T500 456 M-100 480 Q50 456 200 480 T500 480 M-100 504 Q50 480 200 504 T500 504 M-100 528 Q50 504 200 528 T500 528 M-100 552 Q50 528 200 552 T500 552 M-100 576 Q50 552 200 576 T500 576 M-100 600 Q50 576 200 600 T500 600M0-100Q20 50 0 200T0 500M60-100Q80 50 60 200T60 500M120-100Q140 50 120 200T120 500M180-100Q200 50 180 200T180 500M240-100Q260 50 240 200T240 500M300-100Q320 50 300 200T300 500M360-100Q380 50 360 200T360 500M420-100Q440 50 420 200T420 500M480-100Q500 50 480 200T480 500M540-100Q560 50 540 200T540 500M600-100Q620 50 600 200T600 500'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 600px 600px;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    opacity: 0.08;
+  }
+
+  .dark body::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='white' stroke-width='0.4' opacity='0.2'%3E%3Cpath d='M-100 0Q50-20 200 0T500 0M-100 24 Q50 0 200 24 T500 24 M-100 48 Q50 24 200 48 T500 48 M-100 72 Q50 48 200 72 T500 72 M-100 96 Q50 72 200 96 T500 96 M-100 120 Q50 96 200 120 T500 120 M-100 144 Q50 120 200 144 T500 144 M-100 168 Q50 144 200 168 T500 168 M-100 192 Q50 168 200 192 T500 192 M-100 216 Q50 192 200 216 T500 216 M-100 240 Q50 216 200 240 T500 240 M-100 264 Q50 240 200 264 T500 264 M-100 288 Q50 264 200 288 T500 288 M-100 312 Q50 288 200 312 T500 312 M-100 336 Q50 312 200 336 T500 336 M-100 360 Q50 336 200 360 T500 360 M-100 384 Q50 360 200 384 T500 384 M-100 408 Q50 384 200 408 T500 408 M-100 432 Q50 408 200 432 T500 432 M-100 456 Q50 432 200 456 T500 456 M-100 480 Q50 456 200 480 T500 480 M-100 504 Q50 480 200 504 T500 504 M-100 528 Q50 504 200 528 T500 528 M-100 552 Q50 528 200 552 T500 552 M-100 576 Q50 552 200 576 T500 576 M-100 600 Q50 576 200 600 T500 600M0-100Q20 50 0 200T0 500M60-100Q80 50 60 200T60 500M120-100Q140 50 120 200T120 500M180-100Q200 50 180 200T180 500M240-100Q260 50 240 200T240 500M300-100Q320 50 300 200T300 500M360-100Q380 50 360 200T360 500M420-100Q440 50 420 200T420 500M480-100Q500 50 480 200T480 500M540-100Q560 50 540 200T540 500M600-100Q620 50 600 200T600 500'/%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.1;
+  }
+
+  body::after {
+    content: "";
+    @apply fixed inset-0 pointer-events-none;
+    z-index: -4;
+    background: 
+      radial-gradient(ellipse at 10% 10%, rgba(18, 56, 89, 0.05) 0%, transparent 50%),
+      radial-gradient(ellipse at 90% 10%, rgba(217, 139, 43, 0.08) 0%, transparent 40%),
+      radial-gradient(ellipse at 50% 90%, rgba(217, 139, 43, 0.03) 0%, transparent 50%);
+  }
+
+  .dark body::after {
+    background: 
+      radial-gradient(ellipse at 10% 10%, rgba(18, 56, 89, 0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 90% 10%, rgba(217, 139, 43, 0.15) 0%, transparent 45%),
+      radial-gradient(ellipse at 50% 90%, rgba(15, 46, 72, 0.3) 0%, transparent 50%);
+  }
+
+  body {
+    @apply bg-background text-foreground overflow-x-hidden antialiased selection:bg-primary/20 selection:text-primary relative;
+  }
+
+  .paper-texture {
+    @apply relative;
+  }
+  .paper-texture::before {
+    content: "";
+    @apply absolute inset-0 pointer-events-none z-0;
+    border-radius: inherit;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+    mix-blend-mode: multiply;
+  }
+  .dark .paper-texture::before {
+    opacity: 0.04;
+    mix-blend-mode: soft-light;
+  }
+
+  /* Dot Matrix Tech Texture for Panels (optional utility) */
+  .bg-tech-dots {
+    background-image: radial-gradient(rgba(15, 46, 72, 0.1) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .dark .bg-tech-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  }
+
+  /* Circuit Signature Pattern */
+  .circuit-bg {
+    position: relative;
+    z-index: 0;
+  }
+  .circuit-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%233b82f6' stroke-width='0.5' opacity='0.15'%3E%3Cpath d='M0 40h40l20 20h60l20-20h60M40 0v40m20 20v40m60 0V60m20-20V0M0 140h60l20 20h40l20-20h60M60 200v-40m20-20v-40m40 0v40m20 20v40'/%3E%3Ccircle cx='40' cy='40' r='1.5'/%3E%3Ccircle cx='120' cy='60' r='1.5'/%3E%3Ccircle cx='60' cy='140' r='1.5'/%3E%3Ccircle cx='140' cy='160' r='1.5'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 200px 200px;
+    background-repeat: repeat;
+  }
+
+  /* Mikro-topográfia Signature Pattern */
+  .mikro-topo-bg {
+    position: relative;
+    z-index: 0;
+  }
+  .mikro-topo-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    /* Extreme-density tileable topography */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cg fill='none' stroke='%230F2E48' stroke-width='0.6' opacity='0.3'%3E%3Cpath d='M-50 0Q25-10 100 0T250 0M-50 12 Q25 0 100 12 T250 12 M-50 24 Q25 12 100 24 T250 24 M-50 36 Q25 24 100 36 T250 36 M-50 48 Q25 36 100 48 T250 48 M-50 60 Q25 48 100 60 T250 60 M-50 72 Q25 60 100 72 T250 72 M-50 84 Q25 72 100 84 T250 84 M-50 96 Q25 84 100 96 T250 96 M-50 108 Q25 96 100 108 T250 108 M-50 120 Q25 108 100 120 T250 120 M-50 132 Q25 120 100 132 T250 132 M-50 144 Q25 132 100 144 T250 144 M-50 156 Q25 144 100 156 T250 156 M-50 168 Q25 156 100 168 T250 168 M-50 180 Q25 168 100 180 T250 180 M-50 192 Q25 180 100 192 T250 192 M-50 204 Q25 192 100 204 T250 204 M-50 216 Q25 204 100 216 T250 216 M-50 228 Q25 216 100 228 T250 228 M-50 240 Q25 228 100 240 T250 240 M-50 252 Q25 240 100 252 T250 252 M-50 264 Q25 252 100 264 T250 264 M-50 276 Q25 264 100 276 T250 276 M-50 288 Q25 276 100 288 T250 288 M-50 300 Q25 288 100 300 T250 300M0-50Q10 25 0 100T0 250M30-50Q40 25 30 100T30 250M60-50Q70 25 60 100T60 250M90-50Q100 25 90 100T90 250M120-50Q130 25 120 100T120 250M150-50Q160 25 150 100T150 250M180-50Q190 25 180 100T180 250M210-50Q220 25 210 100T210 250M240-50Q250 25 240 100T240 250M270-50Q280 25 270 100T270 250M300-50Q310 25 300 100T300 250'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 300px 300px;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    opacity: 0.15;
+  }
+  .dark .mikro-topo-bg::before,
+  .mikro-topo-bg-dark::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300' viewBox='0 0 300 300'%3E%3Cg fill='none' stroke='white' stroke-width='0.6' opacity='0.3'%3E%3Cpath d='M-50 0Q25-10 100 0T250 0M-50 12 Q25 0 100 12 T250 12 M-50 24 Q25 12 100 24 T250 24 M-50 36 Q25 24 100 36 T250 36 M-50 48 Q25 36 100 48 T250 48 M-50 60 Q25 48 100 60 T250 60 M-50 72 Q25 60 100 72 T250 72 M-50 84 Q25 72 100 84 T250 84 M-50 96 Q25 84 100 96 T250 96 M-50 108 Q25 96 100 108 T250 108 M-50 120 Q25 108 100 120 T250 120 M-50 132 Q25 120 100 132 T250 132 M-50 144 Q25 132 100 144 T250 144 M-50 156 Q25 144 100 156 T250 156 M-50 168 Q25 156 100 168 T250 168 M-50 180 Q25 168 100 180 T250 180 M-50 192 Q25 180 100 192 T250 192 M-50 204 Q25 192 100 204 T250 204 M-50 216 Q25 204 100 216 T250 216 M-50 228 Q25 216 100 228 T250 228 M-50 240 Q25 228 100 240 T250 240 M-50 252 Q25 240 100 252 T250 252 M-50 264 Q25 252 100 264 T250 264 M-50 276 Q25 264 100 276 T250 276 M-50 288 Q25 276 100 288 T250 288 M-50 300 Q25 288 100 300 T250 300M0-50Q10 25 0 100T0 250M30-50Q40 25 30 100T30 250M60-50Q70 25 60 100T60 250M90-50Q100 25 90 100T90 250M120-50Q130 25 120 100T120 250M150-50Q160 25 150 100T150 250M180-50Q190 25 180 100T180 250M210-50Q220 25 210 100T210 250M240-50Q250 25 240 100T240 250M270-50Q280 25 270 100T270 250M300-50Q310 25 300 100T300 250'/%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.2;
+  }
+
+  /* Glassmorphism Card System - Solid grounded but with blur edge */
+  .glass-card {
+    @apply border border-border/60 shadow-lg transition-all duration-300 backdrop-blur-xl;
+    background: rgba(255, 255, 255, 0.7);
+  }
+  .dark .glass-card {
+    background: rgba(15, 23, 42, 0.7);
+    @apply border-white/10;
+  }
+
+  .glass-card:hover {
+    @apply border-primary/60 dark:border-primary/60 shadow-2xl;
+    background: rgba(255, 255, 255, 1);
+  }
+  .dark .glass-card:hover {
+    background: rgba(21, 58, 90, 1);
+  }
+  /* Glassmorphism Input System - More grounded */
+  .glass-input {
+    @apply bg-[#0F2E48]/5 dark:bg-white/5 border border-[#0F2E48]/10 dark:border-white/10 rounded-2xl px-6 py-4 text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition-all font-bold placeholder:text-muted-foreground/50 text-foreground;
+  }
+  .glass-input:hover {
+    @apply border-[#0F2E48]/20 dark:border-white/20 bg-[#0F2E48]/5 dark:bg-white/10;
+  }
+  .glass-input:focus {
+    @apply bg-white dark:bg-[#0F2E48] ring-2 ring-primary/20 border-primary;
+  }
+
+  /* Glassmorphism Select System - More grounded */
+  .glass-select {
+    @apply bg-[#0F2E48]/5 dark:bg-white/5 border border-[#0F2E48]/10 dark:border-white/10 rounded-full px-6 py-3.5 text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition-all font-bold cursor-pointer appearance-none text-foreground;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7' /%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.5rem center;
+    background-size: 1.25rem;
+  }
+  .glass-select:hover {
+    @apply border-[#0F2E48]/20 dark:border-white/20 bg-[#0F2E48]/5 dark:bg-white/10;
+  }
+  .glass-select:focus {
+    @apply bg-white dark:bg-[#0F2E48] ring-2 ring-primary/20 border-primary;
+  }
+  .glass-select option {
+    @apply bg-background text-foreground font-medium;
+  }
+
+  /* Form Label Typography Hierarchy */
+  .glass-label {
+    @apply block text-[11px] font-black text-foreground uppercase tracking-[0.25em] mb-4 px-1;
+  }
+
+  /* Glassmorphism Selection Button - for platform/mode selection */
+  .glass-selection-btn {
+    @apply flex flex-col items-center gap-2 p-5 rounded-2xl transition-all duration-300 active:scale-95 border-2;
+  }
+  .glass-selection-btn:not(.active) {
+    @apply bg-background border-border text-foreground/70 hover:bg-muted hover:text-foreground shadow-sm;
+  }
+  .glass-selection-btn.active {
+    @apply bg-primary text-primary-foreground border-primary shadow-xl shadow-primary/30 scale-105 font-black;
+  }
+  .glass-selection-btn.disabled {
+    @apply opacity-25 grayscale cursor-not-allowed pointer-events-none bg-muted/50 border-transparent;
+  }
+
+  /* Simple Source Selector Toggle */
+  .glass-toggle-group {
+    @apply flex bg-[#0F2E48]/5 dark:bg-white/10 p-1 rounded-2xl border border-[#0F2E48]/5 dark:border-white/5;
+  }
+  .glass-toggle-btn {
+    @apply flex-1 py-3 text-[11px] font-black uppercase tracking-widest rounded-xl transition-all duration-300 text-foreground/60;
+  }
+  .glass-toggle-btn.active {
+    @apply bg-primary text-primary-foreground shadow-lg shadow-primary/25;
+  }
+  .glass-toggle-btn:not(.active):hover {
+    @apply text-foreground bg-[#0F2E48]/5 dark:bg-white/5;
+  }
+
+  /* Glass Pill - for small selectable tags/options */
+  .glass-pill {
+    @apply px-4 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider transition-all duration-300 border-2;
+  }
+  .glass-pill:not(.active) {
+    @apply bg-[#0F2E48]/5 dark:bg-white/5 border-transparent text-foreground/60 hover:bg-[#0F2E48]/10 dark:hover:bg-white/10 hover:text-foreground;
+  }
+  .glass-pill.active {
+    @apply bg-primary/15 border-primary text-primary shadow-md shadow-primary/5;
+  }
+
+  /* Glassmorphism Button System */
+  .glass-btn-primary {
+    @apply relative overflow-hidden bg-primary text-primary-foreground backdrop-blur-sm border border-primary/20 rounded-xl px-4 py-2 font-bold shadow-lg shadow-primary/20 transition-all duration-300;
+  }
+  .glass-btn-primary::after {
+    content: '';
+    @apply absolute inset-0 bg-white/20 opacity-0 transition-opacity duration-300;
+  }
+  .glass-btn-primary:hover {
+    @apply shadow-xl shadow-primary/30 -translate-y-0.5;
+  }
+  .glass-btn-primary:hover::after {
+    @apply opacity-100;
+  }
+  .glass-btn-primary:active {
+    @apply scale-95 translate-y-0 shadow-sm shadow-primary/10;
+  }
+
+  .glass-btn-secondary {
+    @apply relative overflow-hidden bg-white/40 dark:bg-white/5 backdrop-blur-md border border-white/40 dark:border-white/10 rounded-xl px-4 py-2 font-bold text-foreground shadow-sm transition-all duration-300;
+  }
+  .glass-btn-secondary:hover {
+    @apply bg-white/60 dark:bg-white/10 border-white/60 dark:border-white/20 shadow-md -translate-y-0.5;
+  }
+  .glass-btn-secondary:active {
+    @apply scale-95 translate-y-0 shadow-sm;
+  }
+
+  /* Skeleton Loading */
+  .skeleton {
+    @apply animate-pulse bg-[#0F2E48]/5 dark:bg-white/5 rounded-xl;
+  }
+
+  /* Custom Clean Scrollbar */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: var(--color-border);
+    border-radius: 20px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  
+  .custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background-color: var(--color-muted-foreground);
+  }
+
+  html {
+    @apply font-sans overflow-x-hidden;
+    scroll-behavior: smooth;
+  }
+  
+  /* Quiet Intelligence Interaction System */
+  .transition-all, .transition-colors, .transition-opacity, .transition-transform {
+    transition-duration: var(--duration-normal);
+    transition-timing-function: var(--ease-smooth);
+  }
+
+  .hover-scale {
+    transition: transform var(--duration-fast) var(--ease-smooth);
+  }
+  .hover-scale:hover {
+    transform: scale(1.02);
+  }
+  .hover-scale:active {
+    transform: scale(0.98);
+    transition-duration: var(--duration-fast);
+  }
+  
+  .fade-up {
+    animation: fadeUp var(--duration-normal) var(--ease-smooth) forwards;
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

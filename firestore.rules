@@ -1,0 +1,169 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // -------------------------------------------------------------------------
+    // GLOBAL HELPERS
+    // -------------------------------------------------------------------------
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      // In AI Studio preview, we check both the admins collection and verified master emails
+      return isSignedIn() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        request.auth.token.email == 'hello@smartphases.hu' ||
+        request.auth.token.email == 'hello@archphases.hu'
+      );
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // USER PROFILES
+    // -------------------------------------------------------------------------
+    match /users/{userId} {
+      // Users can read their own profile. Admins can read all.
+      allow get: if isOwner(userId) || isAdmin();
+      allow list: if isAdmin();
+      
+      // Allow users to initialize their own profiles during onboarding
+      allow create: if isOwner(userId) && isValidId(userId) && (
+        incoming().keys().hasOnly(['uid', 'email', 'name', 'company', 'credits', 'role', 'status', 'createdAt', 'lastLogin', 'initialized', 'packageId']) &&
+        incoming().uid == userId &&
+        incoming().email == request.auth.token.email &&
+        incoming().role == 'user' &&
+        incoming().status == 'active' &&
+        incoming().credits in [50, 250, 500, 1000] &&
+        incoming().packageId in ['trial', 'starter', 'business', 'enterprise'] &&
+        incoming().initialized == true
+      );
+      
+      // Update restrictions for security
+      allow update: if (isOwner(userId) || isAdmin()) && (
+        isAdmin() || (
+          // USER SELF-UPDATE: Only allowed fields according to specific requirements
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'photoURL', 'company', 'displayName', 'companyName', 
+            'lastLogin', 'settings', 'postStats', 'activeBrandKitId', 
+            'onboardingCompleted', 'unlockedBadges', 'updatedAt'
+          ]) && (
+            // Protective clause: Non-admin cannot change credits, packages, or sensitive status
+            !incoming().keys().hasAny([
+              'credits', 'totalCredits', 'reservedCredits', 'package', 'currentPackage', 
+              'subscription', 'packageId', 'subscriptionStatus', 'isVerified', 'phoneNumber', 'status'
+            ])
+          )
+        )
+      );
+      
+      allow delete: if isAdmin();
+
+      // --- SUBCOLLECTIONS ---
+
+      // Credit History: READ ONLY for owners. Users can only create their initial package entry.
+      match /creditHistory/{historyId} {
+        allow read: if isOwner(userId) || isAdmin();
+        allow create: if isOwner(userId) && (
+           incoming().keys().hasOnly(['type', 'amount', 'description', 'timestamp', 'status']) &&
+           incoming().type == 'purchase' &&
+           incoming().description.matches('^Üdvözlő csomag: .*') &&
+           incoming().status == 'completed' &&
+           incoming().amount in [50, 250, 500, 1000]
+        );
+        allow update, delete: if false;
+      }
+
+      // Credit Reservations: READ ONLY for owners (if needed). WRITE ONLY for Backend/Admin.
+      match /creditReservations/{resId} {
+        allow read: if isOwner(userId) || isAdmin();
+        allow write: if false;
+      }
+
+      // User's private assets & brand kits
+      match /brandKits/{kitId} {
+        allow read, write: if isOwner(userId) || isAdmin();
+        
+        match /media/{mediaId} {
+          allow read, write: if isOwner(userId) || isAdmin();
+        }
+        match /folders/{folderId} {
+          allow read, write: if isOwner(userId) || isAdmin();
+        }
+        
+        // History items per platform
+        match /facebook/{contentId} { allow read, write: if isOwner(userId) || isAdmin(); }
+        match /instagram/{contentId} { allow read, write: if isOwner(userId) || isAdmin(); }
+        match /linkedin/{contentId} { allow read, write: if isOwner(userId) || isAdmin(); }
+        match /wordpress/{contentId} { allow read, write: if isOwner(userId) || isAdmin(); }
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // SYSTEM COLLECTIONS
+    // -------------------------------------------------------------------------
+
+    // Admin List
+    match /admins/{adminId} {
+      allow read: if isSignedIn();
+      allow write: if false; // Managed manually or via console
+    }
+
+    // Public Assets
+    match /assets/{assetId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Support Tickets
+    match /tickets/{ticketId} {
+      allow create: if isSignedIn();
+      allow read, update: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // Bug Reports
+    match /bugReports/{reportId} {
+      allow create: if isSignedIn();
+      allow get: if isSignedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && isAdmin();
+      allow update: if isAdmin() || (
+        isOwner(existing().userId) && 
+        incoming().diff(existing()).affectedKeys().hasOnly(['messages', 'updatedAt', 'status'])
+      );
+      allow delete: if isAdmin();
+    }
+
+    // System Intelligence
+    match /system_intelligence/{intelligenceId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn(); // Users can contribute to learnings via chat
+      allow update, delete: if isAdmin();
+    }
+
+    // Audit Logs
+    match /auditLogs/{logId} {
+      allow create: if isSignedIn();
+      allow read: if isAdmin();
+    }
+  }
+}

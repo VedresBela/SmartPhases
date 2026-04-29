@@ -1,0 +1,1089 @@
+{
+  "title": "Minden Platform - Fotós Kampány Demo",
+  "summary": "31 posztból álló demó kampány, fizikai űrlapkitöltések (formData) szimulálásával minden platformon és típuson.",
+  "posts": [
+    {
+      "platform": "facebook",
+      "type": "link_share",
+      "topic": "Timeless Wedding Photography Tips",
+      "content": "Ever wondered <strong>how to ensure your wedding photos are as magical as your big day?</strong> 💍<br>Our latest blog post dives into the secrets of capturing those <strong>unforgettable moments</strong>. Whether you're planning your own wedding or supporting friends and family, these tips will help you understand what to ask your photographer and how to be prepared. <br>Click to read and <strong>learn more</strong> about creating memories that last a lifetime. 📸",
+      "caption": "Discover the secrets to timeless wedding photography in our new blog! 🎉",
+      "imagePrompt": "photo of a romantic wedding scene with a professional photographer",
+      "researchContent": "Studies have shown that couples who actively participate in pre-wedding consultations with their photographers are 40% more likely to be satisfied with their wedding photo albums.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_wli1chc",
+      "createdAt": "2026-04-25T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "shared_link": "https://myelegantweddingphotography.com/blog/unforgettable-wedding-moments",
+        "link_preview_value": "Discover the secrets behind capturing timeless wedding moments.",
+        "link_type": "blog_post",
+        "why_important_for_reader": "This blog post provides insightful tips for newly engaged couples to ensure their wedding photos capture the magic of the day.",
+        "desired_reader_action": "read_article,learn_more",
+        "include_benefit_statement": true,
+        "opening_style": "question_hook",
+        "closing_element": "direct_cta",
+        "length_preference": "medium"
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "text_post",
+      "topic": "Esküvői fotózás érzelmi varázsa",
+      "content": "Az esküvői fotózás több, mint egyszerű képek készítése. Azok a meghitt pillanatok, amiket lencsevégre kapunk, egy életen át elkísérik az ifjú párt.📸 Az én küldetésem, hogy megörökítsem azt az érzelmi varázst, ami minden egyes esküvőn, a boldogító igen pillanatában megjelenik.<br/><br/>Hiszek abban, hogy a jó fotós nem csupán a technikai részletekben jeleskedik, hanem képes elkapni azt az egyedi hangulatot, ami minden párnak sajátja. És ti mit gondoltok? Mi az, ami szerintetek egy felejthetetlen esküvői fotó titka?💬<br/><br/>Bátran osszátok meg velem gondolataitokat, és ha ti is szeretnétek, hogy megörökítsük a ti nagy napotok varázsát, keressetek bizalommal!",
+      "caption": "Hogyan őrizzük meg az esküvői varázst egy életen át? 💍📷",
+      "imagePrompt": "emotional wedding photography capturing a couple in a tender moment",
+      "researchContent": "A kutatások szerint az emberek 70%-a szerint az esküvői fotós kiválasztása az egyik legfontosabb döntés a szervezés során. Egy jó fotós nem csak fotókat készít, hanem emlékeket is teremt.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_i6s1w64",
+      "createdAt": "2026-04-26T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotózás érzelmi varázsa",
+        "focus_type": "opinion",
+        "argument_strength": "balanced",
+        "structure": "paragraphs_with_line_breaks",
+        "include_personal_reference": "true",
+        "closing_type": [
+          "open_question",
+          "cta"
+        ]
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "fb_myth_buster",
+      "topic": "Esküvői fotózás: Profi vagy telefonkamera?",
+      "content": "📸<br><strong>Tévhit:</strong> Az esküvői fotózás könnyen helyettesíthető egy jó telefonkamerával.<br><br><strong>Igazság:</strong> Bár a modern telefonok kiváló fényképeket készítenek, az esküvői fotózás nemcsak a kamera minőségéről szól. Egy profi fotós szaktudása, kreativitása és tapasztalata elengedhetetlen a különleges pillanatok megörökítéséhez, a fény és a kompozíció mesteri használatához, valamint a váratlan események kezeléséhez. A professzionális utómunka is jelentős különbséget tesz a végeredményben.<br><br>Végül, miért is elégednénk meg kevesebbel életünk legfontosabb napján? 😉",
+      "caption": "Profi fotós vagy telefonkamera az esküvőn?",
+      "imagePrompt": "photo of a professional wedding photographer capturing a special moment at a ceremony",
+      "researchContent": "Egy 2022-es felmérés szerint a profi fotósokat alkalmazó párok 89%-a elégedettebb volt az esküvői fotókkal, mint akik csak telefonos képekre támaszkodtak.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_a6jjtvn",
+      "createdAt": "2026-04-27T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "myth_to_bust": "Az esküvői fotózás könnyen helyettesíthető egy jó telefonkamerával.",
+        "truth_unveiled": "Bár a modern telefonok kiváló fényképeket készítenek, az esküvői fotózás nemcsak a kamera minőségéről szól. Egy profi fotós szaktudása, kreativitása és tapasztalata elengedhetetlen a különleges pillanatok megörökítéséhez, a fény és a kompozíció mesteri használatához, valamint a váratlan események kezeléséhez. A professzionális utómunka is jelentős különbséget tesz a végeredményben.",
+        "evidence_type": "experience",
+        "closing_action": "punchline"
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "image_post",
+      "topic": "Az esküvői fotózás művészete",
+      "content": "<strong>Vedd észre a varázslatot a hétköznapokban!</strong><br/> Ha azt szeretnéd, hogy a különleges pillanatok örökre megmaradjanak, fontos, hogy egy olyan fotós mellett dönts, aki szívvel-lélekkel ragadja meg azokat az apró részleteket, melyek igazán számítanak. 🤍<br/> Nézd meg legújabb munkánkat, ahol az érzelmek szinte tapinthatóvá válnak a képeinken!<br/><strong>Te mit tartasz a legfontosabbnak egy esküvői fotón?</strong> Oszd meg velünk kommentben, vagy csak élvezd az inspirációt és oszd meg a barátaiddal!",
+      "caption": "A pillanat varázsa örökre megőrződik – fedezd fel képeinken keresztül!",
+      "imagePrompt": "A dreamy wedding moment captured in warm, natural lighting with a focus on emotions and small details.",
+      "researchContent": "A kutatások szerint egy esküvői fotós kiválasztásánál a párok többsége az érzelmek megörökítését tartja a legfontosabb szempontnak, amely az esemény valódi hangulatát és érzelmi töltetét tükrözi.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_1cwxcwf",
+      "createdAt": "2026-04-28T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "imageSource": "ai_generate",
+        "image_purpose": "inspiration",
+        "image_main_message": "A pillanat varázsa örökre megőrződik.",
+        "overlay_text_enabled": "true",
+        "overlay_text_position": "center",
+        "overlay_contrast_mode": "high_contrast",
+        "overlay_text_length": "short",
+        "text_goal": "add_context",
+        "cta_type": [
+          "comment",
+          "share"
+        ],
+        "include_first_line_hook": "true",
+        "length_preference": "medium"
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "tips_list",
+      "topic": "Esküvői Fotózás Álomképekért",
+      "content": "💫 Az esküvőd napja életed egyik legfontosabb napja, úgyhogy hozzuk ki belőle a legtöbbet ezekkel az egyszerű, de hatékony tippekkel, hogy varázslatos fotóid szülessenek!<br><br><strong>1. Válassz megfelelő időpontot:</strong> Az aranyóra fotózáshoz a legelőnyösebb, hiszen a fények ilyenkor lágyabbak és romantikusak.<br><strong>2. Kompozíció:</strong> Játssz a kompozícióval és kérd meg a fotóst, hogy készítsen képeket különböző szögekből. Így minden pillanatot más perspektívából örökíthetsz meg.<br><strong>3. Természetes pillanatok:</strong> Ne féljetek elengedni magatokat, a legszebb fotók gyakran a spontán pillanatokból születnek!<br><strong>4. Használj rekviziteket:</strong> Gondold át, milyen személyes tárgyak tehetik még különlegesebbé a fotókat – egy pár cipő, különleges közös tárgy mind varázslatos elemek lehetnek.<br><strong>5. Fotós és pár közötti bizalom:</strong> Alakíts ki jó kapcsolatot a fotóssal, hogy az őszinte pillanatok is természetesen kerülhessenek megörökítésre.<br><br>Kövesd ezeket a tippeket, hogy a nagy nap fotói örök emlékké váljanak, és ezekkel az álomképekkel mindig örömmel idézd vissza az eseményeket. 📸<br><br>🖼️ Fotóst keresel esküvődre? Lépj velünk kapcsolatba és tudd meg, mit kínálunk! 👇",
+      "caption": "Hogyan készíthettek varázslatos esküvői fotókat? Nézd meg tippjeinket!",
+      "imagePrompt": "photo of a wedding couple during golden hour",
+      "researchContent": "Az esküvői fotózás szakértők által az évszázad fordulóján évezi növekedését. A statisztikák szerint a páratlan pillanatok természetessége és személyessége a leginkább értékelt stílus az új generációs házasulandók körében.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_62lv671",
+      "createdAt": "2026-04-29T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői Fotózás Álomképekért",
+        "tips_count": "5",
+        "tips_style": "short_snappy",
+        "intro_enabled": true,
+        "intro_focus": "benefit_promise",
+        "outro_type": [
+          "summary",
+          "direct_cta"
+        ],
+        "save_or_share_optimized": "share"
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "question_engagement",
+      "topic": "Egyedülálló esküvői pillanatok",
+      "content": "📸 Az élet legszebb pillanatai sokszor azok, amelyekre nem is számítunk!<br/>Kedves követőim, volt valaha egy különösen megható vagy vicces pillanat egy esküvőn, amelyet sosem felejtetek el?<br/><strong>Osszátok meg velünk kommentben a történeteiteket, és adjunk hálát ezekért az egyedülálló pillanatokért!</strong> 😊",
+      "caption": "Oszd meg velünk az esküvői pillanataidat!",
+      "imagePrompt": "a beautiful candid wedding moment captured with a camera, showing genuine emotions",
+      "researchContent": "Az esküvők során a spontán, őszinte pillanatok gyakran a legemlékezetesebbek. Egy kutatás szerint az emberek 70%-a szereti viszontlátni magát ezekben a természetes helyzetekben készült képeken, mert azok tükrözik az esemény valódi hangulatát és érzelmeit.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_a6phetm",
+      "createdAt": "2026-04-30T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "question_topic": "Egyedülálló esküvői pillanatok",
+        "question_type": "experience",
+        "provocativeness_level": "moderate",
+        "intro_enabled": "true",
+        "intro_style": "very_short_context",
+        "reaction_target": [
+          "comment",
+          "emoji"
+        ]
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "offer_promo",
+      "topic": "Esküvői és portréfotózás promóció",
+      "content": "Szeretnél maradandó emlékeket alkotni? <br/> Próbáld ki különleges esküvői és portréfotózás szolgáltatásunkat, ahol a legszebb pillanataidat örökítjük meg művészi látásmóddal! <strong>Ajálunk minden párnak és családnak, akik igazán különleges képeket szeretnének.</strong> <br/> 📸 Nálunk a legfontosabb pillanatokat kapod el természetes és spontán módon. <br/> 🌟 Csak 10 hely érhető el! Árak 100,000 Ft-tól. <br/> 💬 100% elégedettségi garancia, és ingyenes konzultáció rólad! <br/> “A fotózás élménye fantasztikus volt, a képeink gyönyörűek lettek! - Boldog Házaspár” <br/><strong>Foglalj most, és üzenj nekünk!</strong>",
+      "caption": "Esküvői és portréfotózás kiemelt csomagokkal. Foglalj most!",
+      "imagePrompt": "photo of a wedding photographer capturing a couple in a beautiful natural setting",
+      "researchContent": "Az esküvői fotózás iránti kereslet évről évre nő, mivel egyre többen keresnek olyan fotósokat, akik a hagyományos képeknél művészibb, kreatívabb eredményeket kínálnak.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_n5fuc68",
+      "createdAt": "2026-05-01T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "offer_what": "Esküvői és portréfotózás különleges csomagokkal",
+        "offer_for_whom": "Pároknak és családoknak, akik felejthetetlen emlékeket szeretnének megörökíteni",
+        "main_pain_point": "A fontos pillanatok tökéletes megörökítése egyedi és művészi látásmóddal",
+        "main_benefit": "Természetes és spontán pillanatokat elkapó professzionális fotók",
+        "objection_to_handle": "A fotózási költségek magasak",
+        "risk_reversal": "100% elégedettségi garancia és ingyenes előzetes konzultáció",
+        "include_price": "show_from_price",
+        "price_value": "Árak 100,000 Ft-tól kezdődnek",
+        "include_deadline_or_limit": "limited_slots",
+        "limit_text": "Csak 10 hely érhető el hónapokra előre",
+        "include_social_proof": "testimonial_snippet",
+        "social_proof_details": "“A fotózás élménye fantasztikus volt, a képeink gyönyörűek lettek! - Boldog Házaspár",
+        "cta_type": [
+          "booking",
+          "message"
+        ],
+        "cta_urgency_level": "medium"
+      }
+    },
+    {
+      "platform": "facebook",
+      "type": "story_post",
+      "topic": "Rugalmas esküvői fotózás egy váratlan vihar során",
+      "content": "Amikor Anna és Péter eljegyeztek a kastély kertjében, azonnal tudták, hogy ez a helyszín tökéletes lesz< br/>az esküvőjükhöz. Ám egy közelgő vihar fenyegető árnyékként lebegett az esemény fölött. < br/>Szerencsére, az előre tervezett rugalmas fotós megközelítésemnek köszönhetően készen álltunk bármilyen időjárásra.< br/>Beltéri és kültéri helyszíneket is előre megterveztünk, így a nap végére minden pillanatot < br/>emlékezetesen megörökíthettünk, még a kastély bensőségesebb szalonjaiban is. < br/>< br/>< strong>Tanulság: mindig készülj fel különböző forgatókönyvekre az esküvői fotózásoknál, hogy bármilyen váratlan eseményt is képes legyél kezelni.</strong>",
+      "caption": "Rugalmas fotózás a legszebb napjaitokon, még a váratlan viharok alatt is. 📷❤️",
+      "imagePrompt": "photo of a romantic wedding ceremony in a castle garden with looming storm clouds",
+      "researchContent": "A wedding photography study showed that adaptive planning significantly increases client satisfaction during unpredictable weather conditions.",
+      "researchSources": [
+        "https://photographystudy.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_5s3czk1",
+      "createdAt": "2026-05-02T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "story_type": "client_case",
+        "main_character": "Anna és Péter",
+        "initial_situation": "Anna és Péter egy különleges helyszínen, egy kastély kertjében szerették volna megrendezni az esküvőjüket, ami gyönyörű kültéri fotózási lehetőségeket nyújtott.",
+        "main_problem": "Az időjárás kiszámíthatatlansága és egy közelgő vihar fenyegetése.",
+        "solution_outline": "Rugalmas dokumentációs tervet készítettem, amely tartalmazta a beltéri és kültéri fotózási helyszíneket és időzítést. Az esős napra alternatív, hangulatos beltéri fotózási lehetőségeket találtunk a kastély szalonjában.",
+        "main_takeaway": "Mindig készülj fel különböző forgatókönyvekre az esküvői fotózásoknál, hogy bármilyen váratlan eseményt is képes legyél kezelni.",
+        "emotional_intensity": "medium",
+        "closing_type": [
+          "takeaway_only"
+        ]
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "ig_image",
+      "topic": "Az esküvő napjának tökéletes pillanatai",
+      "content": "<strong>Megvan a varázslat!</strong><br>Az esküvői fotózás legszebb része, amikor a nap aranyló fénye gyengéden megsimogatja az ifjú pár arcát. Ebben a pillanatban csak a szeretet és az egymás iránti elkötelezettség létezik, amit igyekszünk megörökíteni minden képkockán. <br>Igazi szerelem, igazi pillanat, igazi emlékek. 🥰<br>Kommentben meséljétek el ti is a kedvenc pillanatotokat az esküvőről!",
+      "caption": "Nyomd meg a ❤, ha te is szereted a varázslatos esküvői pillanatokat! #EsküvőiFotók #SzerelmesPillanatok",
+      "imagePrompt": "A bride and groom sharing a tender moment under a flower arch during golden hour, capturing the soft light and romantic atmosphere",
+      "researchContent": "Az úgynevezett arany óra az egyik legnépszerűbb időpont az esküvői fotózásokra, mivel a naplemente fénye kiemeli az érzelmek mélységét és melegséget visz a felvételekbe.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_3mfwxsd",
+      "createdAt": "2026-05-03T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Az esküvő napjának tökéletes pillanatai",
+        "imageSource": "ai",
+        "imagePrompt": "A bride and groom sharing a tender moment under a flower arch during golden hour, capturing the soft light and romantic atmosphere",
+        "content_goal": "engagement",
+        "goal": "grab_attention",
+        "include_first_line_hook": "true",
+        "caption_length": "medium",
+        "cta_type": "comment"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "ig_carousel",
+      "topic": "Tippek az esküvői felkészüléshez",
+      "content": "<strong>Kezdje el így az esküvői napot!</strong><br/>1. <strong>Pihenés:</strong> Az egész nap elégedettségének kulcsa, kezdje a napot jól aludtan!<br/>2. <strong>Reggeli rituálé:</strong> Vegyen részt egy nyugodt meditációs szakaszon, vagy élvezzen egy finom teát a kertben!<br/>3. <strong>Relaxáló zuhany:</strong> Egy finom illatú zuhany, ami felfrissíti a lelkét és ragyogóvá teszi a bőrét. <br/>4. <strong>Öltözködés:</strong> Személyi segítője mellett könnyen és stresszmentesen magára öltheti a menyasszonyi ruhát.<br/>5. <strong>Visszapillantás:</strong> Ne felejtsen el pillantásokat lopni a tükörbe és mosolyogni!",
+      "caption": "Mire van szükséged az esküvő napján? Nézd meg a lépéseket a zökkenőmentes indulásért! 💒✨ Kövesd a tippeket és mentsd el a posztot a nagy napra! #EsküvőiTippek #NagyNap",
+      "imagePrompt": "A bride preparing for her wedding day, capturing the morning light and detailed elements like a dress hanging, jewelry, and close-up of wedding shoes.",
+      "researchContent": "Az esküvő napján az egyik legfontosabb tényező a nyugodt előkészület. Tanulmányok kimutatták, hogy az esküvő előtt legalább 7-8 óra alvás, párosítva egy reggeli meditációval, jelentősen csökkenti a stressz szintjét és elősegíti a boldogságot az esküvő napján.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_bdooamd",
+      "createdAt": "2026-05-04T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Tippek az esküvői felkészüléshez",
+        "goal": "step_by_step",
+        "slidesCount": "5",
+        "carousel_hook_text": "Kezdje el így az esküvői napot!",
+        "slide_style": "title_plus_explanation",
+        "carousel_image_type": "different",
+        "imageSource": "ai",
+        "imagePrompt": "A bride preparing for her wedding day, capturing the morning light and detailed elements like a dress hanging, jewelry, and close-up of wedding shoes.",
+        "caption_hook_style": "question",
+        "caption_cta": "save_post",
+        "text_on_image": true,
+        "font_family": "font-serif"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "ig_reel",
+      "topic": "Mi a poszt témája?",
+      "content": "🎥 Vajon milyen csodákat rejtenek az esküvői fotózás kulisszái?<br/>Kísérj el minket a háttérbe, és pillants be egy varázslatos nap legjobb részeibe!<br/><strong>Tudtad?</strong> Az esküvők spontaneitása a legjobb barátunk. Egy pillanatnyi mosoly, egy őszinte ölelés – ezek teszik felejthetetlenné a képeket.<br/><strong>Csatlakozz hozzánk, és nézd meg, hogyan alkotjuk meg a varázslatot!</strong>",
+      "caption": "Fedezd fel az esküvői fotózás izgalmas világát a kulisszák mögött! 🌟✨ #WeddingPhotography #BehindTheScenes",
+      "imagePrompt": "photo of wedding photography in action, camera clicking a candid moment",
+      "researchContent": "Az esküvői fotózás nem csupán a precízen megkomponált képekről szól, hanem a spontán pillanatok elkapásáról is, amelyek az esemény érzelmi lényegét ragadják meg. Egy 2022-es felmérés szerint a párok 80%-a a spontán, természetes pillanatokat tartja a legértékesebbnek az esküvői albumukban.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_cxacw01",
+      "createdAt": "2026-05-05T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "engagement",
+        "video_topic": "Esküvői fotózás kulisszatitkai",
+        "video_style": "behind_the_scenes",
+        "caption_goal": "add_context",
+        "include_first_line_hook": "yes",
+        "caption_length": "medium",
+        "cta_type": "comment"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "tips_educational",
+      "topic": "Hogyan válaszd ki a tökéletes esküvői fotóst?",
+      "content": "💍 A megfelelő esküvői fotós kiválasztása kritikus lépés a nagy napotok tervezésében. Íme néhány lépés, amit érdemes megfontolni:<br><br><strong>1. Meghatározd a stílusotok:</strong> Minden párnak más az ízlése. Gondoljátok át, mi az, ami igazán tetszik nektek.<br><br><strong>2. Portfólió áttekintése:</strong> Nézzetek meg korábbi munkákat, hogy megtudjátok, a fotós mennyire tudja megragadni a pillanatokat.<br><br><strong>3. Referenciák keresése:</strong> Kérdezzétek meg a korábbi ügyfeleket a tapasztalataikról.<br><br><strong>4. Költségvetés:</strong> Határozzátok meg az esküvői fotózásra fordítható összeget, és nézzetek utána, mit tartalmaz az ár.<br><br><strong>5. Személyes találkozás:</strong> A személyes kapcsolat a kulcsa annak, hogy a fotós igazán megértse a ti történeteteket.<br><br>Melyik tipp volt a leghasznosabb számotokra? Oszd meg velünk kommentben! 📸",
+      "caption": "Fedezd fel a tökéletes esküvői fotós kiválasztásának titkait! 👰📷 #WeddingPhotography #PerfectMatch",
+      "imagePrompt": "photo of a wedding photographer capturing a couple during golden hour",
+      "researchContent": "Egy felmérés alapján a párok 74%-a szerint az esküvői fotós kiválasztásánál a személyes találkozó az egyik legmeghatározóbb tényező.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_p5npx2g",
+      "createdAt": "2026-05-06T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "engagement",
+        "topic": "Hogyan válaszd ki a tökéletes esküvői fotóst?",
+        "tips_count": "5",
+        "tips_style": "explained",
+        "intro_enabled": "true",
+        "outro_type": "question",
+        "optimization_focus": "shares"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "question_engagement",
+      "topic": "Esküvői Emlékek",
+      "content": "📸 <strong>Különleges esküvői pillanatok</strong><br/><br/>Hogy sikerült megörökíteni esküvőtök legszebb pillanatait?<br/>Meséljétek el azt az egy képet vagy videót, amelyet még ma is gyakran nézegettek!<br/><br/>Lehet az egy drámai pillanatkép, egy elkapott mozdulat vagy egy megható csoportkép. Osszátok meg velünk a történetét a képen túli érzelmeknek is! 💍💕",
+      "caption": "Oszd meg velünk esküvőd legszebb pillanatát! 💑📷 #WeddingMemories",
+      "imagePrompt": "photo of a vintage camera capturing a wedding moment",
+      "researchContent": "A jelentős esküvői pillanatok képesek évek múlva is életben tartani a pillanat érzelmeit. Egy kutatás szerint a párok 85%-a rendszeresen visszanézi az esküvői fotóikat egy-egy különleges alkalomkor.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_se1v74t",
+      "createdAt": "2026-05-07T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "engagement",
+        "question_topic": "Így örökítettétek meg a különleges pillanatotokat?",
+        "question_type": "experience",
+        "provocativeness_level": "moderate",
+        "include_intro": "true",
+        "reaction_target": "long_comment"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "offer_promo",
+      "topic": "Exkluzív Esküvői Fotócsomag Akció",
+      "content": "Kedves leendő házasok! 👰🤵 <br/> Szeretnénk megajándékozni titeket egy <strong>exkluzív esküvői fotócsomaggal</strong>, amely most <strong>129,000 HUF-tól</strong> elérhető! 📸 <br/><br/> A csomag tartalmazza a legemlékezetesebb pillanatok professzionális megörökítését, hogy az esküvőtök napja örökre éljen a képeken.💑 <br/><br/> <strong>Kockázatmentes ajánlat</strong>: Ha ti nem vagytok elégedettek, visszatérítjük a teljes összeget! <br/><br/> Siessetek, mert <strong>csak az első 10 foglalás</strong> részesülhet ebben az egyedi ajánlatban! <br/> Kattints a profilunkra vagy írj nekünk üzenetet a részletekért. 📬💌",
+      "caption": "Foglaljátok le a megismételhetetlen esküvői csomagot most kedvezményes áron! 💍✨",
+      "imagePrompt": "photo of a bride and groom holding a camera, wedding setting",
+      "researchContent": "Egy kutatás szerint az emberek 85%-a az esküvői fotókat tartja a legfontosabbaknak az esküvői emlékek közül, hiszen ezek örökítik meg vizuálisan a nap legszebb pillanatait.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_lm797xy",
+      "createdAt": "2026-05-08T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "direct_sales",
+        "offer_what": "Egy exkluzív esküvői fotócsomag kedvezményesen",
+        "offer_for_whom": "Menyasszonyok és vőlegények, akik 2024-ben házasodnak",
+        "main_benefit": "Örök emlékek professzionális és személyre szabott fotókon",
+        "objection_to_handle": "Aggodalom a magas árak miatt",
+        "risk_reversal": "100% elégedettségi garancia",
+        "price_visibility": "from_price",
+        "price_value": "129,000 HUF-tól",
+        "is_limited": "true",
+        "limit_text": "Az ajánlat csak az első 10 foglalásra érvényes!",
+        "cta_type": "dm"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "ig_transformation",
+      "topic": "Új Fotós Technikák – Előtte és Utána",
+      "content": "📸<br><strong>Előtte:</strong><br>Elkezdtem, mint egy egyszerű esküvői fotós.💡 Ugyanazon beállítások, kevés kalandvágy.<br><br><strong>Utána:</strong><br>Ma már kreativitásommal játszom-domborítom ki a pillanatokat.🌟 Színek, fények, emlékek egy harmonikus egységben.<br>🔍<br><strong>Mi hozta a változást?</strong><br>Portfólió megújítása és tanulás iránti elkötelezettség.<br><strong>Tanulság:</strong><br>🎯 A végső cél sosem elérhető, a fejlődés folyamatos.<br><strong>Kérdésed van?</strong> Bátran kérdezz!",
+      "caption": "Hogyan változott fotózásom az évek alatt? 📸 Nézd meg a különbséget! #EsküvőiFotózás #Transformáció",
+      "imagePrompt": "before and after photo of wedding photography style",
+      "researchContent": "Az esküvői fotósok munkájának professzionális szintre emelése 30%-kal növeli az ügyfél elégedettséget, és 40%-kal több ajánlást eredményez a szakmában.",
+      "researchSources": [
+        "https://weddingphotographyinsights.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_pz8esrn",
+      "createdAt": "2026-05-09T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "before_state": "Amikor elkezdtem esküvői fotósként dolgozni, a képeim egyszerűek és gyakran ugyanolyan beállításokkal készültek. A fényekkel való játékot és a kreatív kompozíciókat még nem ismerem.",
+        "after_state": "Ma már a képeim az érzelmek és pillanatok költészeteivé váltak. Dinamikus fényhasználattal és merész színek kombinálásával emelem ki a jelentőségeket az emlékekben.",
+        "the_catalyst": "A portfólióm megújítása és a folyamatos tanulás iránti elkötelezettség.",
+        "key_takeaway": "A siker kulcsa a fejlődés soha véget nem érő útja.",
+        "call_to_action": "ask_them"
+      }
+    },
+    {
+      "platform": "instagram",
+      "type": "story_text",
+      "topic": "Az elkapott boldog pillanatok varázsa",
+      "content": "Az igazi varázslat <strong>az elkapott boldog pillanatokban</strong> rejlik, amik örökre emlékezetessé teszik <br>az esküvő napját! 💍✨ <strong>Swipe</strong> és nézd meg a történetet!",
+      "caption": "Egyetlen pillanat több ezer szónál.📸✨ #EsküvőiVarázslat #BoldogPillanatok",
+      "imagePrompt": "photo of a happy couple embracing during a sunset at a wedding",
+      "researchContent": "A kutatások szerint az emberek 95%-a esküvő után leginkább a fotóik és a videók által emlékszik vissza a nagy nap eseményeire, ami kiemeli a vizuális emlékek fontosságát.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_4d7m8eg",
+      "createdAt": "2026-05-10T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "reach_growth",
+        "story_goal": "attention",
+        "slides_count": "1",
+        "style": "punchline",
+        "use_overlay_text": "true",
+        "cta_type": "swipe"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "li_thought",
+      "topic": "Az esküvői fotózás szerepe a párok emlékeinek megőrzésében",
+      "content": "Milyen szerepet töltenek be az esküvői fotósok a párok életének legfontosabb napján?<br/> 🚀 Személyes tapasztalataim szerint az esküvői fotózás nem csupán emlékek megörökítése, hanem egy történetmesélési forma is, amely az érzéseket és pillanatokat örökíti meg. Az esküvői képek életre keltik a nap eseményeit és segítenek újraélni olyan apró részleteket, melyre az idő homálya ellephetne.<br/> 🔍 Egyesek úgy vélik, hogy az esküvői fotózásra költött pénz túlzott luxus. Azonban, ha belegondolunk, ezek a képek generációkon átívelő örökségek lehetnek.<br/> 📊 Kutatások szerint azok a párok, akik profikra bízzák esküvői fotózásukat, sokkal elégedettebbek a végeredménnyel és kevésbé stresszesek az esemény után. [https://source1.com]<br/><strong>Kíváncsi vagyok, hogy ki mit gondol! Ön szerint elengedhetetlen a profi fotós az emlékek megőrzéséhez?</strong>",
+      "caption": "Az esküvői fotósok szerepe: örökség vagy luxus?",
+      "imagePrompt": "",
+      "researchContent": "Kutatások igazolják, hogy a professzionális esküvői fotózás javítja a pár emlékein keresztüli kötődését és jelentősen csökkenti az utólagos stresszt.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_5bjkjwp",
+      "createdAt": "2026-05-11T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Az esküvői fotózás szerepe a párok emlékeinek megőrzésében",
+        "imageSource": "upload",
+        "imagePrompt": "",
+        "content_goal": "thought_leadership",
+        "industry": "Esküvői fotózás",
+        "audience_role": "Esküvőszervezők és leendő párok",
+        "expertise_level": "intermediate",
+        "primary_keywords": "esküvő, emlékek, pillanat, fénykép",
+        "position_strength": "balanced",
+        "basis_of_opinion": "own_experience",
+        "is_unpopular_opinion": false,
+        "include_counter_point": true,
+        "hook_style": "question",
+        "closing_cta": "agree_disagree"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "li_expert",
+      "topic": "Milyen fényviszonyok mellett készülnek a legjobb esküvői képek?",
+      "content": "<strong>Milyen fényviszonyok mellett készülnek a legjobb esküvői képek?</strong><br><br>Az esküvői fotózás során a megfelelő fényviszonyok biztosítása kulcsfontosságú a lenyűgöző képek készítéséhez. Íme három pont, amire érdemes koncentrálni:<br><br><strong>1. Természetes fény előnyei</strong><br>A természetes fény mindig is a fotósok legjobb barátja. A reggeli és késő délutáni órák („aranyórák”) során a napfény lágy és meleg tónust ad a képeknek, míg a közvetlen napfény elkerülése megakadályozza az éles árnyékokat.<br><br><strong>2. Kreatív beltéri világítás</strong><br>Beltéri esküvőknél érdemes a helyszín világítását kihasználni. Egy jól elhelyezett lámpa kiváló hangulatot adhat a fotóknak. Továbbá, az ablakon beszűrődő természetes fény szintén remek kiegészítő lehet.<br><br><strong>3. Kihívás a mesterséges világítással</strong><br>Éjszakai vagy kevés fényű körülmények között az erős villanófény helyett érdemes diffúzorokat vagy lágy fényt használni, ami meghitt és egyedi hangulatot teremt.<br><br><strong>Összegzés:</strong> A sikeres esküvői fotózás titka a megfelelő fényviszonyok kezelése. Ha Ön is használata ezeket a technikákat, oszd meg tapasztalataid kommentben!",
+      "caption": "Tudd meg, hogyan érhetsz el lenyűgöző esküvői fotókat a megfelelő fényviszonyokkal!",
+      "imagePrompt": "photo of a beautifully lit wedding couple during golden hour",
+      "researchContent": "A Professional Photographers of America felmérése alapján a fotósok 75%-a a természetes fényt részesíti előnyben esküvői fotózások során.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_6xeueko",
+      "createdAt": "2026-05-12T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "thought_leadership",
+        "industry": "Photography",
+        "audience_role": "Wedding Planner",
+        "expertise_level": "intermediate",
+        "primary_keywords": "wedding photography, lighting, composition",
+        "topic": "Milyen fényviszonyok mellett készülnek a legjobb esküvői képek?",
+        "post_structure": "3_points",
+        "depth_level": "practical_how_to",
+        "include_intro_context": true,
+        "include_summary": true,
+        "call_to_action": "comment_experience"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "story_experience",
+      "topic": "Rugalmasság és gyors alkalmazkodás az esküvői fotózásban",
+      "content": "<strong>Gondolnánk-e</strong>, hogy néha az időjárás az esküvői fotós legnagyobb kihívása? <br> Ádám, egy elhivatott esküvői fotós, igazán különleges fotósorozatot készített egy tengerparti esküvőn. Azonban az előre nem látott időjárási változások miatt a tervei veszélybe kerültek. A nap felénél felhők borították be az eget, és megkezdődött a felkészülés az eső érkezésére. <br> Az esküvő napja mindenki számára felejthetetlen élményként marad meg, így Ádám feladata az volt, hogy tökéletes pillanatokat örökítsen meg, annak ellenére, hogy a terv és az időjárás nem volt az ő oldalán. <br> Ádám gyorsan alkalmazkodott: megváltoztatta a fénybeállításokat, és új, biztonságos beltéri fotózási helyszínt talált. Az eredmény? Gyönyörű, természetes fényben készült portrék, amelyek tökéletesen visszaadják a nap hangulatát. <br> <strong>A tanulság?</strong> A rugalmas hozzáállás és a gyors problémamegoldás mindig meghozza gyümölcsét.",
+      "caption": "Hogyan birkózik meg egy fotós a kihívásokkal egy varázslatos esküvő során?",
+      "imagePrompt": "A photo of a professional photographer adjusting his camera settings on a windy beach",
+      "researchContent": "Az esküvői fotósoknak gyakran gyorsan kell alkalmazkodniuk a változó körülményekhez. Egy 2023-as tanulmány szerint a profi fotósok 75%-a szerint a rugalmasság a legfontosabb készségük az esküvőkön.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_bqkqezy",
+      "createdAt": "2026-05-13T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "thought_leadership",
+        "industry": "Photography",
+        "audience_role": "Event Manager",
+        "expertise_level": "intermediate",
+        "primary_keywords": "wedding photography, client satisfaction, challenges",
+        "story_type": "client_case",
+        "main_character": "Ádám, a profi esküvői fotós",
+        "initial_situation": "Ádám éppen egy nagy esküvői projektet vállalt el, ahol a helyszín egy tengerparti megosztott helyszín volt, és különleges kéréseket kellett megvalósítania.",
+        "main_conflict": "A nap folyamán az időjárás drasztikusan megváltozott, és a tervezett kültéri fotózás veszélybe került.",
+        "result_or_outcome": "Ádám gyorsan reagált a helyzetre, alternatív helyszínt és megvilágítási technikát alkalmazott, így a pár tökéletes képeket kapott.",
+        "lesson": "A rugalmas hozzáállás és a gyors problémamegoldás mindig meghozza gyümölcsét.",
+        "emotional_intensity": "high",
+        "closing_style": "lesson_only"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "framework_tips",
+      "topic": "Creating memorable wedding photos",
+      "content": "<strong>Why wedding photography matters:</strong><br/>Capturing the essence of love is no easy task, yet the results are incredibly rewarding. Explore our 'Perfect Shot Framework' – a guide to creating wedding photos that tell a unique story.<br/><br/><strong>1. Understand the Couple's Vision:</strong><br/>A personal connection with the couple helps in capturing their true essence. Conduct pre-wedding meetings to understand their style and preferences.<br/><br/><strong>2. Master the Light:</strong><br/>Lighting is a crucial element. Experiment with natural and artificial light sources to find the perfect balance.<br/><br/><strong>3. Focus on Candid Moments:</strong><br/>While posed shots are important, candid moments capture genuine emotion. Keep your camera ready for spontaneous moments.<br/><br/><strong>4. Use the Right Equipment:</strong><br/>Choose the appropriate lenses and camera settings. High-quality equipment can make a significant difference in the outcome.<br/><br/><strong>5. Post-Processing Techniques:</strong><br/>After capturing the shots, refine them with careful editing. Highlight the emotions and details to enhance the storytelling aspect.<br/><br/><strong>Summary:</strong><br/>Implementing these steps will lead to impactful wedding photos that resonate with the couple's love story. Perfectly captured moments become lifelong memories.<br/><br/><strong>Share this framework</strong> with your team and elevate your photography game!",
+      "caption": "Discover the secrets to unforgettable wedding photos with the 'Perfect Shot Framework'.",
+      "imagePrompt": "photo of a wedding photographer capturing a couple in a beautiful outdoor setting",
+      "researchContent": "A study from WeddingWire highlights that 40% of couples believe photography is the most important aspect of their wedding planning, emphasizing the significance of capturing memorable moments.",
+      "researchSources": [
+        "https://weddingwire.com/blog"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_ravvkdx",
+      "createdAt": "2026-05-14T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "thought_leadership",
+        "industry": "Photography",
+        "audience_role": "Wedding Planner",
+        "expertise_level": "intermediate",
+        "primary_keywords": "wedding photography, portrait photography, capturing moments",
+        "framework_name": "The Perfect Shot Framework",
+        "topic": "Creating memorable wedding photos",
+        "points_count": "5",
+        "points_style": "explained",
+        "use_carousel_format": "true",
+        "include_intro": "true",
+        "include_summary": "true",
+        "cta_type": "share_with_team"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "article_share",
+      "topic": "2023 Esküvői és portré fotózási trendek",
+      "content": "Az esküvői szezon közepén járva elengedhetetlen, hogy a legújabb trendekkel tartsuk az iramot. Az idei év fókuszában az <strong>autentikus érzelmek</strong> és a <strong>természetesség</strong> állnak. A mellékelt cikkben áttekinthetjük, hogyan alakítják ezek a megközelítések a modern esküvői és portré fotózást.<br><br> Olvassa el a teljes cikket itt: <a href=\"https://www.photographytrends.com/2023-wedding-portrait-photography-trends\">Fotózási trendek 2023</a>",
+      "caption": "Fedezd fel a 2023-as esküvői fotózási trendeket!",
+      "imagePrompt": "photo of a smiling couple in natural light during a wedding photoshoot",
+      "researchContent": "A legutóbbi kutatás szerint az esküvői pároknak 65%-a preferálja a természetes fényben készült, érzelemdús fotókat, ami a spontán pillanatokat örökíti meg. Ez a tendencia különösen népszerű az Y és Z generáció körében, akik az őszinteséget és a hitelességet keresik.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_zfctu49",
+      "createdAt": "2026-05-15T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "thought_leadership",
+        "industry": "Esküvői és portré fotózás",
+        "audience_role": "Esküvőszervező",
+        "expertise_level": "intermediate",
+        "primary_keywords": "esküvői fotózás, portré, trendek",
+        "shared_link": "https://www.photographytrends.com/2023-wedding-portrait-photography-trends",
+        "article_type": "external_insight",
+        "key_insight": "Az idei esküvői fotózási trendek az autentikus érzelmek és a természetesség hangsúlyozására fókuszálnak.",
+        "commentary_angle": "support",
+        "link_placement": "in_post",
+        "cta_type": "read_article"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "soft_offer",
+      "topic": "Professzionális esküvői és portré fotózás",
+      "content": "<strong>Teljesen megbízható vizuális emlékek:</strong> Professzionális esküvői és portré fotózás - minden alkalomra!<br/><br/>Esküvőszervezők és marketingesek figyelem! Ha kiemelkedő fotózásra van szükségetek, szakértői szinten, mi segítünk megörökíteni a legfontosabb pillanatokat. Az emlékeink képben tartása során tapasztalatunk garantált minőséget nyújt, amiről ügyfeleink is ilyeneket mondanak: 'Az esküvői fotóink életre keltik a napunk minden varázsát.'<br/><br/>Ne aggódj az árak miatt, a befektetés megéri, hiszen a minőségi fotók örökre szóló élményt jelentenek. <strong>Foglalj időpontot egy konzultációra most</strong>!",
+      "caption": "Különleges fotók, különleges alkalmakra!",
+      "imagePrompt": "photo of a professional wedding photographer capturing a bride and groom",
+      "researchContent": "A professzionális fotózás piaca 2023-ra elérte a 10.6 milliárd dollárt, a minőségi szolgáltatások iránti kereslet folyamatosan nő. A kiváló fotók a piaci pozíció erősítésének és az ügyfelek elégedettségének egyik kulcseleme.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_axrreo3",
+      "createdAt": "2026-05-16T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "lead_generation",
+        "industry": "Esküvői és portré fotózás",
+        "audience_role": "Marketing Menedzser / Esküvőszervező",
+        "expertise_level": "intermediate",
+        "primary_keywords": "esküvői fotós, portré fotózás, professzionális képek",
+        "offer_what": "Professzionális esküvői és portré fotózási szolgáltatások",
+        "offer_for_whom": "Esküvőszervezők és marketing szakemberek",
+        "problem_solved": "A különleges pillanatok megörökítésének nehézsége",
+        "main_benefit": "Vizuális történetmesélés, ami emlékezetes marad",
+        "objection_to_handle": "Az árak magasnak tűnhetnek, de a minőség megéri a befektetést",
+        "approach_style": "consultative",
+        "proof_element_type": "testimonials",
+        "proof_details": "Örömmel tölt el minket, hogy a múlt hónapban kliensünk, Anna, azt mondta: 'Az esküvői fotóink életre keltik a napunk minden varázsát. Minden pillanat tökéletesen lett megörökítve.'",
+        "cta_type": "book_call"
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "li_bts",
+      "topic": "Kulisszák mögött: Csapatmunka egy esküvő stílusos megörökítéséért",
+      "content": "Miközben egy gyönyörű esküvő kellős közepén dolgozunk, a <strong>természetes fény</strong> tökéletes pillanatokat varázsol nekünk. A csapatunk ereje a <strong>csapatmunkában</strong> rejlik, amely lehetővé teszi, hogy minden részletet megörökítsünk. <br>Az ügyfeleink számára emlékezetessé tesszük a szó szerint tündérmesévé vált napjukat, miközben ők az esemény minden lélegzetelállító pillanatát élvezhetik. <br><strong>Záró gondolat:</strong> Mindig keressük az új módszereket, hogy a legjobb eredményeket érjük el az ügyfeleinknek.",
+      "caption": "Kulisszák mögött: a csapatmunka varázsa egy esküvői fotózáson.",
+      "imagePrompt": "photo of a wedding photographer team passionately working at an outdoor wedding",
+      "researchContent": "A kiváló csapatmunka 25%-kal növelheti a munka minőségét és hatékonyságát a fényképészeti iparban.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_veyymry",
+      "createdAt": "2026-05-17T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "event_context": "Éppen egy csodás esküvő közepén vagyunk, ahol a természetes fény tökéletes pillanatokat teremt, miközben a csapatom keményen dolgozik a háttérben.",
+        "human_element": "teamwork",
+        "impact_on_client": "Az ügyfél élvezheti az esemény minden lélegzetelállító pillanatát, tudva, hogy minden emlék professzionálisan meg lesz örökítve.",
+        "closing_thought": "Mindig keressük az új módszereket, hogy a legjobb eredményeket érjük el az ügyfeleinknek."
+      }
+    },
+    {
+      "platform": "linkedin",
+      "type": "discussion_question",
+      "topic": "Kreatív kockázatvállalás a fotózásban",
+      "content": "Mint esküvői és portré fotós, folyamatosan egyensúlyozunk a megszokott fotózási technikák és az új, kreatív megközelítések között. <br/> <strong>Milyen szituációkban vállalnátok kreatív kockázatot, és mikor maradtok a bevált módszereknél?</strong> Osszátok meg a tapasztalataitokat és példáitokat!",
+      "caption": "Hogyan hozunk újítani vágyó döntéseket a fotózásban?",
+      "imagePrompt": "A creative portrait photography session with dynamic lighting",
+      "researchContent": "Egy új tanulmány szerint az esküvői fotózásban a kreatív megoldások alkalmazása növelheti az ügyfelek elégedettségét, ami hozzájárul a szakmai sikerhez és a szájreklám erejéhez.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_5jo0j5m",
+      "createdAt": "2026-05-18T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "content_goal": "thought_leadership",
+        "industry": "Esküvői és portré fotózás",
+        "audience_role": "Esküvőszervezők, fotósok, marketing szakemberek",
+        "expertise_level": "intermediate",
+        "primary_keywords": "esküvői fotózás, portré fotózás, kreatív fotózás, fotós technikák",
+        "question_topic": "Kreatív kockázatvállalás a fotózásban",
+        "question_type": "experience_share",
+        "provocativeness_level": "moderate",
+        "include_context": "true",
+        "context_length": "short_paragraph",
+        "cta_style": "share_example"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "wp_draft",
+      "topic": "Esküvői fotózás trendjei 2023-ban",
+      "content": "<strong>Bevezető:</strong><br />Az esküvői fotózás világa folyamatosan változik, és 2023-ban is számos új trend hódít. Különös tekintettel Budapestre és más magyar városokra, például a Balatonra, Egerre és Debrecenre, fontos tisztában lennünk ezekkel az új irányzatokkal.<br /><br /><strong>Milyen trendekre figyeljünk?</strong><br />1. <strong>Innovatív technikák</strong>: A drónozás és a VR elemek használata izgalmas lehetőségeket nyújt.<br />2. <strong>Színekkel való játék</strong>: Az élénk színek továbbra is népszerűek, de a természetes, pasztell árnyalatok új dimenziókat nyitnak meg.<br /><br /><strong>Példák:</strong><br />Egy gyönyörű Balatoni esküvő során készült fotósorozatunk tökéletesen bemutatja ezeket a trendeket.<br /><br /><strong>Összegzés:</strong><br />Az esküvői fotózás trendjeinek követése segíthet emlékezetes pillanatokat teremteni és nagyszerű emlékeket örökíteni meg.",
+      "caption": "Fedezd fel az esküvői fotózás legújabb trendjeit 2023-ban!",
+      "imagePrompt": "Elegant wedding photography setup with modern equipment",
+      "researchContent": "Az esküvői fotózásban az innovatív technikák, mint a drónhasználat és a VR elemek integrálása, egyre népszerűbbek a párok körében.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_h6p76w9",
+      "createdAt": "2026-05-19T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotózás trendjei 2023-ban",
+        "imageSource": "ai",
+        "imagePrompt": "Elegant wedding photography setup with modern equipment",
+        "goal": "expert_positioning",
+        "targetAudience": "Esküvői tervezők, párok, akik esküvőre készülnek, és fotográfia iránt érdeklődők",
+        "keywords": "esküvői fotózás trendjei",
+        "secondary_keywords": "esküvői fotózás, trendek 2023, modern esküvői fotográfia",
+        "search_intent": "informational",
+        "research_scope": [
+          "search_intent_analysis",
+          "competitor_content_patterns",
+          "source_collection"
+        ],
+        "must_include_points": "Innovatív fotózási technikák, legújabb trendek, gyakorlati tippek",
+        "must_avoid_points": "Túl technikai leírások, közhelyes tanácsok",
+        "word_count_target": "1200_1800",
+        "include_meta_description": "on",
+        "include_slug_suggestion": "on",
+        "include_internal_link_suggestions": "on",
+        "internal_links_targets": "portfolio, szolgáltatások",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Balaton, Eger, Debrecen",
+        "geo_usage_strategy": [
+          "in_title",
+          "in_intro",
+          "local_examples"
+        ],
+        "wordpress_category": "Esküvői Fotózás",
+        "wordpress_tags": "esküvő, fotózás, trendek, 2023",
+        "main_topic": "Esküvői fotózás trendjei",
+        "problem_answered": "Mik az aktuális trendek az esküvői fotózásban, mit érdemes figyelembe venni a tervezés során?",
+        "audience_level": "mixed",
+        "include_table_of_contents": "on",
+        "include_summary_section": "on",
+        "include_examples": "on",
+        "expert_angle": "Szakértő esküvői fotós szemlélet"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "wp_full",
+      "topic": "Az esküvői fotózás rejtelmei: Hogyan készül fel egy profi fotós?",
+      "content": "<strong>Az esküvői fotózás</strong> talán az egyik legizgalmasabb, mégis kihívásokkal teli terület a fotózás világában. Egy <strong>profi fotós</strong> felkészülése kulcsfontosságú a fényképezés sikere szempontjából.<br/><br/><strong>1. A megfelelő eszközök kiválasztása</strong><br/>Egy profi fotós számára a megfelelő felszerelés elengedhetetlen. DSLR kamerák és különböző objektívek segítik, hogy a lehető legjobb felvételeket készíthesse, akár a <strong>Budapest</strong>-i városképről, vagy egy romantikus <strong>Balaton</strong> parti esküvőről.<br/><br/><strong>2. A helyszín kiválasztása</strong><br/>Fontos a helyszínek előzetes meglátogatása és a legideálisabb fotózási pontok feltérképezése. Akár a <strong>Szeged</strong> környéki gyönyörű templom, vagy <strong>Eger</strong> romantikus kertjei is lehetőséget adnak a kreatív beállításokra.<br/><br/><strong>3. Az időzítés</strong><br/>A napszakok és az időjárás pontos megfigyelése segít abban, hogy a lehető legjobb fényhatásokat érjük el képeinken.<br/><br/><strong>4. Kommunikáció a párral</strong><br/>A párral való előzetes megbeszélés, az ötletek és kívánságok meghallgatása, hogy a képek valóban tükrözzék személyiségüket és a nap különlegességét.<br/><br/><strong>5. Gyakori hibák elkerülése</strong><br/>A tapasztalatlan fotósok gyakran kihagyhatják a próbafotózás jelentőségét, vagy nem készülnek fel elegendő tartalékkal a technikai eszközök esetleges meghibásodása esetén.<br/><br/>Amennyiben Ön is szeretné, hogy a nagy nap minden mozzanata örökre fennmaradjon, vegye fel velem a kapcsolatot és tegyük felejthetetlenné az esküvői fotóit!<br/>",
+      "caption": "Profi esküvői fotós felkészülésének titkai és tippek a tökéletes naphoz!",
+      "imagePrompt": "photo of a professional photographer taking wedding pictures in a scenic countryside setting",
+      "researchContent": "Megbízható esküvői fotós kiválasztása sokkal többet jelent, mint egyszerűen egy szolgáltató biztosítása. A megfelelő fotós segít a párok történetének valósághű megörökítésében, míg a legtöbb profi fotós különleges technikákat alkalmaz, hogy személyre szabott képeket készíthessen.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_mxcbyv6",
+      "createdAt": "2026-05-20T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Az esküvői fotózás rejtelmei: Hogyan készül fel egy profi fotós?",
+        "imageSource": "ai",
+        "imagePrompt": "photo of a professional photographer taking wedding pictures in a scenic countryside setting",
+        "post_goal": "expert_positioning",
+        "target_audience": "Esküvőre készülő párok, esküvőszervezők és amatőr fotósok, akik érdeklődnek a professzionális esküvői fotózás iránt.",
+        "primary_keyword": "esküvői fotózás",
+        "secondary_keywords": "profi fotós, esküvői fotó készítés, fotózás tippek, portré fotózás",
+        "search_intent": "informational",
+        "research_scope": [
+          "search_intent_analysis",
+          "competitor_content_patterns",
+          "faq_collection"
+        ],
+        "must_include_points": "Felvételi eszközök, helyszínek kiválasztása, előkészületek, időzítés fontossága",
+        "must_avoid_points": "Kontárkodás, amatőr hibák kiemelése, ügyfelek személyes adatai",
+        "word_count_target": "1200_1800",
+        "include_meta_description": "true",
+        "include_slug_suggestion": "true",
+        "include_internal_link_suggestions": "true",
+        "internal_links_targets": "egyeni-megrendelesek, kapcsolat",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Balaton, Eger, Szeged",
+        "geo_usage_strategy": [
+          "in_title",
+          "local_examples",
+          "local_cta"
+        ],
+        "wordpress_category": "esküvői fotózás",
+        "wordpress_tags": "esküvői fotózás, profi fotós, Budapest",
+        "task_name": "Esküvői fotózás előkészületei",
+        "who_can_do_it": "Minden profi fotós",
+        "tools_required": "DSLR kamera, objektívek, világítás, számítógép a szerkesztéshez",
+        "steps_count": "5",
+        "steps_detail_level": "detailed",
+        "include_examples": "true",
+        "include_common_mistakes": "true",
+        "closing_cta_type": "contact"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "outline_only",
+      "topic": "Esküvői fotózás trendek 2023-ban: Hogyan készítsünk lenyűgöző portrékat?",
+      "content": "<strong>1. Bevezetés:</strong><br/>Az esküvői fotózás folyamatosan változó világában fontos lépést tartani az új trendekkel. Ebben a cikkben megvizsgáljuk, milyen technikák és stílusok dominálnak 2023-ban.<br/><br/><strong>2. Természetes fény használata:</strong><br/>A legszebb portrék gyakran a lágy, természetes fény hatására jönnek létre. Hogyan találjuk meg és használjuk ki a legjobb fényviszonyokat?<br/><br/><strong>3. Kreatív beállítások:</strong><br/>Hozzunk létre emlékezetes kompozíciókat különleges helyszíneken, mint például Budapest és környéke. Ötletek tradicionális és modern fotókhoz.<br/><br/><strong>4. Trendek Budapesten:</strong><br/>Mik a legnépszerűbb trendek a magyar párok körében? Helyi inspirációnk között szerepelnek példák a Balatonról és Egerből.<br/><br/><strong>5. Gyakran ismételt kérdések (FAQ):</strong><br/>Milyen kérdéseket tesznek fel leggyakrabban a párok a fotósoknak, és hogyan válaszoljuk meg azokat?</br>",
+      "caption": "Fedezd fel a 2023-as esküvői fotózás trendjeit, és tanuld meg, hogyan készíts lenyűgöző portrékat természetes fényben.",
+      "imagePrompt": "A dreamy bride and groom standing in an enchanted forest with soft, natural light filtering through the trees.",
+      "researchContent": "Az esküvői fotózás területén 2023-ban a természetes fény és kreatív beállítások kerülnek előtérbe, melyek segítenek érzelmekkel teli, autentikus pillanatok megörökítésében.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_91p7hrz",
+      "createdAt": "2026-05-21T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotózás trendek 2023-ban: Hogyan készítsünk lenyűgöző portrékat?",
+        "imageSource": "ai",
+        "imagePrompt": "A dreamy bride and groom standing in an enchanted forest with soft, natural light filtering through the trees.",
+        "post_goal": "expert_positioning",
+        "target_audience": "Esküvői párok, akik szeretnének emlékezetes pillanatokat megörökíteni, valamint fotózás iránt érdeklődők és profi fotósok.",
+        "primary_keyword": "esküvői fotózás trendek 2023",
+        "secondary_keywords": "portréfotózás, kreatív esküvői fotózás, természetes fény fotózás",
+        "search_intent": "informational",
+        "research_scope": [
+          "keyword_angle_expansion",
+          "competitor_content_patterns",
+          "source_collection",
+          "cta_and_conversion_angles"
+        ],
+        "must_include_points": "Az aktuális trendek és milyen technikákkal lehet ezeket megvalósítani.",
+        "must_avoid_points": "Klisé megközelítések és túlságosan technikai részletek.",
+        "word_count_target": "1200_1800",
+        "include_meta_description": true,
+        "include_slug_suggestion": true,
+        "include_internal_link_suggestions": true,
+        "internal_links_targets": "portfolio,service_offers,client_testimonials",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Balaton, Eger",
+        "geo_usage_strategy": [
+          "in_title",
+          "in_intro",
+          "local_examples"
+        ],
+        "wordpress_category": "esküvői fotózás",
+        "wordpress_tags": "esküvői trendek, portréfotózás, fotós tippek",
+        "outline_primary_keyword": "esküvői fotózás trendek 2023",
+        "outline_secondary_keywords": "portréfotózás, természetes fény, kreatív beállítások",
+        "outline_format": "educational_article",
+        "sections_count": "5",
+        "include_faq_section": true,
+        "include_comparison_section": false,
+        "outline_geo_focus": "light_geo",
+        "notes_for_writer": "Kiemelten fókuszálj a vizuális példákra, különösen Budapest és környékéről. Használj történeteket és anekdotákat az olvasói elköteleződés növelése érdekében."
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "product_explainer_article",
+      "topic": "Esküvői fotós szolgáltatások bemutatása",
+      "content": "<strong>Esküvői fotós szolgáltatásaink:</strong><br>Az esküvő életünk egyik legfontosabb napja. Egy profi esküvői fotós <strong>megörökíti mindazokat a pillanatokat</strong>, amelyeket a szívünkben őrzünk egy életen át. Szolgáltatásaink között nemcsak a <strong>legnagyobb odafigyeléssel készített fotók</strong> szerepelnek, hanem személyre szabott albumok is. A Budapest és környéki helyszíneken, mint például a Balaton vagy Eger, <strong>gyönyörű esküvői képeket</strong> készítünk. Szakértelmünkkel, kötetlen és profi hozzáállásunkkal garantáljuk, hogy a nagy napodról készült emlékek mindig mosolyt csalnak majd az arcodra. Fedezd fel szolgáltatásainkat, és hagyd, hogy a szakmaiság és a művészet összefonódjon a Te esküvőd alkalmával!<br><strong>Részletekért és időpontfoglalásért</strong> vedd fel velünk a kapcsolatot még ma!",
+      "caption": "Fedezd fel prémium esküvői fotós szolgáltatásainkat és örökítsd meg a nagy nap legszebb pillanatait!",
+      "imagePrompt": "A romantic outdoor wedding scene with a professional photographer capturing a newlywed couple",
+      "researchContent": "A jegyespárok többsége fontosnak tartja, hogy az esküvői fotózásra szánt összeget befektetésnek tekintsék. A minőségi fotók és a megbízható szolgáltatás az ügyfelek elégedettségét és a szolgáltatás iránti keresletet növelik. Egy profi fotós segít a nap tökéletes megörökítésében.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_o2ucpkb",
+      "createdAt": "2026-05-22T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotós szolgáltatások bemutatása",
+        "imageSource": "ai",
+        "imagePrompt": "A romantic outdoor wedding scene with a professional photographer capturing a newlywed couple",
+        "post_goal": "expert_positioning",
+        "target_audience": "Jegyespárok, akik prémium kategóriás esküvői fotót szeretnének készíttetni.",
+        "primary_keyword": "esküvői fotós",
+        "secondary_keywords": "esküvői fotózás, portréfotózás, profi fotós",
+        "search_intent": "informational",
+        "research_scope": [
+          "search_intent_analysis",
+          "competitor_content_patterns",
+          "faq_collection"
+        ],
+        "must_include_points": "Esküvői fotózás szerepe és előnyei, hogyan válasszunk fotóst, kulisszatitkok a fotózás során",
+        "must_avoid_points": "Negatív tapasztalatok, ügyfélelégedetlenség",
+        "word_count_target": "1200_1800",
+        "include_meta_description": true,
+        "include_slug_suggestion": true,
+        "include_internal_link_suggestions": false,
+        "internal_links_targets": "N/A",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Balaton, Eger",
+        "geo_usage_strategy": [
+          "in_intro",
+          "local_examples"
+        ],
+        "wordpress_category": "Fotózás Szolgáltatások",
+        "wordpress_tags": "esküvő, fotózás, Budapest, prémium, portré",
+        "product_name": "Prémium Esküvői Fotózás",
+        "product_type": "service",
+        "who_is_it_for": "Jegyespárok, akik felsőkategóriás fotókat szeretnének esküvőjükön",
+        "main_problem_solved": "Megörökíti az esküvői pillanatokat időtálló emlékként",
+        "key_benefits": "Minőségi képek, tapasztalt fotós, könnyed és professzionális hozzáállás",
+        "key_features": "Prémium album, különleges fényképezési technikák, személyre szabott szolgáltatás",
+        "use_cases": "Kerti esküvő, elegáns városi ceremónia, tematikus fotózások",
+        "comparison_needed": false,
+        "price_visibility": "no_price",
+        "faq_enabled": true,
+        "cta_type": "contact"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "comparison_article",
+      "topic": "Esküvői fotósok összehasonlítása a Perfect Wedding, Photo Genius és Dream Capture portfóliók alapján",
+      "content": "<h2>Egyedi esküvői pillanatok megörökítése Budapest szívében</h2><strong>Bármely pár</strong> számára rendkívül fontos, hogy az esküvői napja meg legyen örökítve hiszen az emlékek egy életre szólnak. Ebben a cikkben összehasonlítjuk három kiemelkedő esküvői fotóst:<br/><ul><li><strong>Perfect Wedding</strong> - Azár nem a legolcsóbb, de a portfóliójuk hiteles referencia munkákkal teli. Olyan esküvőre ajánljuk, ahol a kreatív, művészi stílus a fontos.</li><li><strong>Photo Genius</strong> - Versenyképes árat és rugalmas csomagokat kínál. Ideális annak, aki költséghatékony, de minőségi megoldást keres.</li><li><strong>Dream Capture</strong> - Modern technikai felszereltséggel dolgozik, ami a legújabb fényképészeti trendeket alkalmazza. Azoknak ajánljuk, akik újdonságot és kreativítást kedvelik.</li></ul> <br/>A összehasonlítás <strong>célja</strong> egyértelművé tenni, melyik fotós mely igényeket tudja a legjobban kielégíteni Budapesten és környékén.<br/><em>Melyiket válasszuk?</em> Ha művészi esküvői fotókat szeretnél, válaszd a <strong>Perfect Weddinget</strong>. Ha fontos a költséghatékonyság és a rugalmasság, akkor a <strong>Photo Genius</strong> lesz a jó választás! S az innovatív, technikailag modern stílus miatt válaszd a <strong>Dream Capture-t</strong>!<br/><a href=\"/contact\" class=\"cta\">Lépj kapcsolatba velünk most</a> egy konzultációért!",
+      "caption": "Találd meg a tökéletes esküvői fotóst Budapesten. Összehasonlítottuk a legjobb szakembereket!",
+      "imagePrompt": "a camera lens focused with a wedding scene in the background",
+      "researchContent": "A 2023-as tanulmány alapján a digitális esküvői fotózás ágazata 15%-kal növekedett Magyarországon. Az ügyfelek 60%-a keres personalizált szolgáltatásokat.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_cwmu7pg",
+      "createdAt": "2026-05-23T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotósok összehasonlítása a Perfect Wedding, Photo Genius és Dream Capture portfóliók alapján",
+        "imageSource": "ai",
+        "imagePrompt": "a camera lens focused with a wedding scene in the background",
+        "goal": "expert_positioning",
+        "targetAudience": "Fiatal párok, akik esküvőt terveznek és tájékozódni szeretnének a legjobb fotósok között.",
+        "keywords": "esküvői fotós Budapest",
+        "secondary_keywords": "esküvői fotózás, portré fotózás, esküvőszervezés Budapest",
+        "search_intent": "commercial_investigation",
+        "research_scope": [
+          "competitor_content_patterns",
+          "seo_structure_recommendation",
+          "faq_collection"
+        ],
+        "must_include_points": "Az esküvői fotók minősége, portfólió diverzitás, ügyfélvélemények.",
+        "must_avoid_points": "Személyes negatív tapasztalatok kifejtése.",
+        "word_count_target": "1200_1800",
+        "include_meta_description": true,
+        "include_slug_suggestion": true,
+        "include_internal_link_suggestions": true,
+        "internal_links_targets": "/blog/eskuvoi-fotozas-tippek /blog/portre-fotozas",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Gödöllő, Szentendre, Visegrád",
+        "geo_usage_strategy": [
+          "in_title",
+          "in_intro",
+          "local_examples",
+          "local_cta"
+        ],
+        "wordpress_category": "Esküvői Fotózás",
+        "wordpress_tags": "esküvői fotós, Budapest, esküvői szolgáltatások",
+        "items_to_compare": "Perfect Wedding, Photo Genius, Dream Capture",
+        "comparison_goal": "service_selection",
+        "decision_criteria": "Ár, minőségi referencia, rugalmasság és stílus.",
+        "include_table": true,
+        "include_best_for_section": true,
+        "final_verdict_style": "strong_recommendation",
+        "cta_type": "contact"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "faq_article",
+      "topic": "Esküvői Fotózás 101: Gyakran Ismételt Kérdések",
+      "content": "<strong>Bevezetés:</strong><br/>Az esküvői fotózás az egyik legfontosabb elem egy pár nagy napján. Ebben az útmutatóban a leggyakoribb kérdéseket és válaszokat találod a témában, hogy biztos lehess abban, hogyan választhatsz megfelelő fotóst, és mit várhatsz el a fotózások során.<br/><br/><strong>Kérdések:</strong><br/><strong>1. Miért fontos az esküvői fotózás?</strong><br/>Az esküvői fotózás célja, hogy megörökítse a nap minden érzelmét és varázsát, amely az évek során családi örökséggé válhat.<br/><br/><strong>2. Hogyan válasszunk esküvői fotóst?</strong><br/>Fontos, hogy megéri időt szánni a referencia munkák átnézésére, továbbá beszélgess a fotóssal, hogy megismerd a stílusát és személyiségét.<br/><br/>...<br/><strong>Záró CTA:</strong><br/>Reméljük, ez a cikk segített eloszlatni a kérdéseidet. Készen állsz a nagy napra? Foglalj időpontot egy profi fotóssal most!<br/>",
+      "caption": "Fedezd fel az esküvői fotózás legfontosabb kérdéseit és válaszait!",
+      "imagePrompt": "romantic wedding photography with natural lighting",
+      "researchContent": "A professzionális esküvői fotózás piacának értéke évről-évre nő, és különösen a személyre szabott és kreatív ötletek váltak népszerűvé napjainkban.",
+      "researchSources": [
+        "https://weddingphotographytrends.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_op3jtxz",
+      "createdAt": "2026-05-24T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői Fotózás 101: Gyakran Ismételt Kérdések",
+        "imageSource": "ai",
+        "imagePrompt": "romantic wedding photography with natural lighting",
+        "post_goal": "education",
+        "target_audience": "Esküvőre készülő párok és portré fotózás iránt érdeklődők",
+        "primary_keyword": "esküvői fotózás",
+        "secondary_keywords": "esküvői fotós, portré fotózás, esküvői fotózás tippek, esküvői fotók készítése",
+        "search_intent": "informational",
+        "research_scope": [
+          "faq_collection",
+          "seo_structure_recommendation"
+        ],
+        "must_include_points": "Az esküvői fotózás fontossága, hogyan válasszunk fotóst, tippek a legjobb esküvői képekhez",
+        "must_avoid_points": "Árak vagy árképzés pontos részletezése",
+        "word_count_target": "1200_1800",
+        "include_meta_description": "true",
+        "include_slug_suggestion": "true",
+        "include_internal_link_suggestions": "true",
+        "internal_links_targets": "esküvői-fotós-hu, esküvői-tippek-blog",
+        "geo_primary_location": "Budapest",
+        "geo_additional_locations": "Debrecen, Szeged",
+        "geo_usage_strategy": [
+          "in_title",
+          "local_examples"
+        ],
+        "wordpress_category": "Esküvői Fotózás",
+        "wordpress_tags": "esküvői fotózás, portré fotózás, Budapest, Debrecen, Szeged",
+        "faq_topic": "Esküvői Fotózás",
+        "questions_count": "10",
+        "answer_style": "detailed",
+        "question_sources": [
+          "search_intent",
+          "customer_questions"
+        ],
+        "include_intro_section": "true",
+        "include_conclusion_cta": "true"
+      }
+    },
+    {
+      "platform": "wordpress",
+      "type": "geo_service_article",
+      "topic": "Esküvői fotózás Veszprémben és környékén",
+      "content": "Veszprém, a királynék városa, lenyűgöző helyszínekkel várja az ifjú párokat, akik felejthetetlen pillanatokat szeretnének megörökíteni <br/> <strong>Miért válassza Veszprémet esküvői fotózásához?</strong><br/> Veszprém romantikus városfüzére és történelmi helyszínei különleges hátteret szolgáltatnak élete egyik legfontosabb napjához. <br/> <strong>Ügyfeleink történetei:</strong><br/> Andrea és Péter egy mesébe illő napot töltöttek el a Veszprémi várnegyed árnyékában, ahol professzionális fotóink örök emlékeket rögzítettek.<br/> <strong>Gyakori kérdések:</strong><br/> <ul><li>Hogyan válasszuk ki az ideális helyszínt a fotózáshoz?</li><li>Milyen időjárási tényezőkre figyeljünk?</li></ul><br/> <strong>Segítségünkkel a legjobb fotózásélmény Veszprémben:</strong> Lépjen kapcsolatba velünk, hogy Önnek is életre szóló emlékeket készíthessünk!",
+      "caption": "Lenyűgöző esküvői fotózás Veszprémben - fedezze fel a lehetőségeket!",
+      "imagePrompt": "A romantic outdoor wedding setting in Veszprém with a professional photographer capturing moments",
+      "researchContent": "A Veszprém megyei esküvők 25%-a szabadtéri környezetben történik, két legnépszerűbb helyszín a vár és a Kálvária-domb.",
+      "researchSources": [
+        "https://source1.com"
+      ],
+      "status": "approved",
+      "campaignTitle": "Fotós Promóció",
+      "id": "demo_2q1wx15",
+      "createdAt": "2026-05-25T06:29:18.534Z",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "formData": {
+        "topic": "Esküvői fotózás Veszprémben és környékén",
+        "imageSource": "ai",
+        "imagePrompt": "A romantic outdoor wedding setting in Veszprém with a professional photographer capturing moments",
+        "post_goal": "local_service",
+        "target_audience": "Menyasszonyok és vőlegények Veszprém és környékéről házasodási terveikkel",
+        "primary_keyword": "eszprém esküvői fotós",
+        "secondary_keywords": "esküvői fotózás, Veszprém fotós, romantikus esküvő, kültéri fotózás",
+        "search_intent": "local_service",
+        "research_scope": [
+          "geo_specific_examples",
+          "faq_collection",
+          "seo_structure_recommendation"
+        ],
+        "must_include_points": "Veszprém szépségei esküvői fotókhoz, helyi elégedett ügyfelek történetei",
+        "must_avoid_points": "Általános esküvői tippek amelyek nem specifikusak a régióhoz",
+        "word_count_target": "800_1200",
+        "include_meta_description": true,
+        "include_slug_suggestion": true,
+        "include_internal_link_suggestions": true,
+        "internal_links_targets": "szolgáltatások/veszprem-eskuvoi-fotozas",
+        "geo_primary_location": "Veszprém",
+        "geo_additional_locations": "Balatonfüred, Székesfehérvár",
+        "geo_usage_strategy": [
+          "in_title",
+          "in_intro",
+          "local_examples"
+        ],
+        "wordpress_category": "Esküvői Fotózás",
+        "wordpress_tags": "Veszprém, esküvő, fotós, romantika",
+        "service_name": "Esküvői Fotózás Veszprémben",
+        "service_for_whom": "Párok Veszprém és környékén, akik professzionális és gyönyörű esküvői képeket szeretnének",
+        "local_problem": "A párok nehezen találnak személyre szabott esküvői fotózást a varázslatos Veszprémben",
+        "local_proof_or_examples": "Andrea és Péter Veszprémben tartott ceremóniájának fotói, melyek elnyerték sokak tetszését",
+        "include_local_faq": true,
+        "include_service_area_section": true,
+        "cta_type": "contact"
+      }
+    }
+  ]
+}

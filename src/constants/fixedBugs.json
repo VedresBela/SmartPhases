@@ -1,0 +1,17 @@
+[
+  "TQLlHQMuPvpZJDSkZSY5",
+  "invalid-token-firebase-init",
+  "permissions-fix-profile-extra-data",
+  "permissions-fix-team-members",
+  "gemini-api-key-fix-frontend",
+  "firebase-auth-registration-fix",
+  "brand-profile-quick-save-fix",
+  "timezone-badges-fix",
+  "manual-purchase-permissions-fix",
+  "manual-purchase-dual-app-fix",
+  "token-audience-mismatch-fix",
+  "google-auth-library-verification-fix",
+  "firestore-cross-project-access-fix",
+  "robust-firebase-init-fix",
+  "unified-db-instance-fix"
+]
